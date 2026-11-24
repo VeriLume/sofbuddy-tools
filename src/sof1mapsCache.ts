@@ -1,3 +1,4 @@
+// Legacy database name kept so existing map caches survive the project rename.
 const DB_NAME = "sof-entity-editor";
 const STORE = "sof1maps-zips";
 const DB_VER = 1;

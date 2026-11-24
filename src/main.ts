@@ -1904,7 +1904,7 @@ function initUI() {
   $("#map-pl-export").addEventListener("click", () => {
     const json = exportMapListsJson();
     const d = new Date();
-    const name = `sof-entity-editor-map-lists-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}.json`;
+    const name = `sofbuddy-tools-map-lists-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}.json`;
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([json], { type: "application/json" }));
     a.download = name;

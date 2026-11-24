@@ -144,6 +144,18 @@ body {
   max-height: 4.5em;
   overflow-y: auto;
 }
+.sidebar-replay {
+  display: inline-block;
+  margin: 0 0 6px;
+  color: #8ab4f8;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.sidebar-replay:hover {
+  color: #aecbfa;
+  text-decoration: underline;
+}
 .entity-inspector {
   position: absolute;
   left: 10px;

@@ -131,6 +131,23 @@ export default defineConfig({
   },
   plugins: [
     {
+      name: "replay-index",
+      configureServer(server) {
+        // `public/replay/index.html` is a static subpage, but Vite's SPA
+        // fallback answers `/replay/` with the editor. Point the directory
+        // URL at its own index so the sidebar link works in dev.
+        server.middlewares.use((req, _res, next) => {
+          const url = req.url ?? "";
+          if (url === "/replay" || url.startsWith("/replay?")) {
+            req.url = "/replay/index.html" + url.slice("/replay".length);
+          } else if (url === "/replay/" || url.startsWith("/replay/?")) {
+            req.url = "/replay/index.html" + url.slice("/replay/".length);
+          }
+          next();
+        });
+      },
+    },
+    {
       name: "entity-profile-disk-sync",
       configureServer(server) {
         server.middlewares.use(entityProfileReadMiddleware());

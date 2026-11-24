@@ -2,6 +2,7 @@
  * Browser persistence: last sof1maps zip, folder/map fields, recent opens (sof1maps only).
  */
 
+// Legacy localStorage keys kept so existing map caches survive the rename.
 const LS_KEY = "sof-entity-editor-map-cache-v1";
 const LS_AUTOLOAD = "sof-entity-editor-autoload-v1";
 const MAX_RECENT = 10;

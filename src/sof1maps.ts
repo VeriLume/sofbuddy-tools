@@ -59,7 +59,7 @@ export async function fetchZipFromSof1maps(relPath: string): Promise<{ data: Arr
   if (!r.ok) throw new Error(`Fetch ${relPath}: ${r.status} ${r.statusText}`);
   const buf = await r.arrayBuffer();
   writeCachedZip(relPath, buf).catch((err) => {
-    console.warn("[sof-entity-editor] IndexedDB cache write failed (private mode / blocked storage?):", err);
+    console.warn("[sofbuddy-tools] IndexedDB cache write failed (private mode / blocked storage?):", err);
   });
   return { data: buf, fromCache: false };
 }

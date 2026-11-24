@@ -3,6 +3,7 @@ import { strToU8, zipSync } from "fflate";
 /** Bundled repo files live here so Vite can import them. Exported zips use `<profile>/<mapRel>.txt` at repo root. */
 export const ENTITY_PROFILES_DIR = "entity-profiles";
 
+// Legacy localStorage key kept so the selected profile survives the rename.
 export const LS_CURRENT_PROFILE = "sof-entity-editor-current-profile-v1";
 
 const bundled = import.meta.glob("../entity-profiles/**/*.txt", {

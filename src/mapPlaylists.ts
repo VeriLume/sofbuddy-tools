@@ -1,5 +1,6 @@
 /** Repo-relative zip paths (e.g. `dm/doom2sof.zip`) — same as sof1maps fetch. */
 
+// Legacy localStorage key kept so existing playlists survive the rename.
 const LS_KEY = "sof-entity-editor-map-playlists-v1";
 const NOTE_MAX = 160;
 

@@ -1,12 +1,14 @@
 {
-  "name": "sof-entity-editor",
+  "name": "sofbuddy-tools",
   "private": true,
   "version": "0.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "npm run test:replay",
+    "test:replay": "bash tools/tests/svdemo_viewer/run.sh"
   },
   "devDependencies": {
     "@types/node": "^22.19.17",
