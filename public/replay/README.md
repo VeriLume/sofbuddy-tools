@@ -118,9 +118,45 @@ v46); no OpenMerc code is copied into this MIT project.
   and draws them as a camera-centred box using the original `st_to_vec`
   orientation. If the pak has no matching sky, a background gradient remains.
   `CS_SKYROTATE` is not animated yet.
-- **Players:** depth-tested box figures with a facing marker, one colour per
-  slot. The selected POV's own body is hidden in POV mode and shown in a free
-  camera. MD2/Ghoul models are not loaded yet.
+- **Players:** depth-tested **procedural dummy humanoids** (torso, head, visor,
+  arms, legs, boots and a dummy rifle). They walk from the recorded velocity,
+  turn with the edict angles, and fall over on death. One colour per slot. The
+  selected POV's own body is hidden in POV mode and shown in a free camera.
+  No MD2/Ghoul model or skin is loaded.
+- **Gore:** an inferred, deterministic timeline of wounds, severed limbs,
+  head explosions, gibs, blood sprays, dummy gore chunks and floor pools.
+  The `.sbd` format does not record Ghoul hit zones or effect messages, so the
+  viewer reconstructs them from health drops, damage direction, death and
+  respawn transitions. See below.
+- **POV damage:** a short red vignette when the selected POV takes damage.
+
+### Dummy actors and gore
+
+The actor and gore code is in [`actors.js`](actors.js). All geometry is built
+from boxes, tapered tubes, a lofted torso and a low-poly sphere at runtime; no
+game model, skin or texture is used. Pieces are deterministic, so dragging the
+timeline backwards and forwards shows the same death.
+
+The reconstruction uses the behaviour documented by OpenMerc's clean-room
+SPEC-721/SPEC-720 (gore zones, wound thresholds, severing, gib limits, blood
+pools) as a reference:
+
+- Health drops accumulate per inferred zone. Wound levels are
+  `1..100`, `101..200`, `>200`; wounded parts darken toward blood red.
+- A killing hit severs a limb when it is large enough (approximating the
+  original explosive/spread flags or >500 accumulated zone damage). A head
+  hit produces a head explosion.
+- Very large overkill or a body below `-50` health on a heavy hit gibs the
+  whole dummy: the body disappears, at most two dummy limbs fly, and smaller
+  gore chunks settle around the blood pool.
+- Severed pieces get a ballistic toss, spin, floor bounce and a small blood
+  burst on impact. Gib chunks and blood pools remain when a body respawns.
+- Blood particles are rendered as depth-tested point sprites; pools are
+  alpha-blended floor discs; the top-down view draws both.
+
+Gore is off when the footer **gore** box is cleared, or with `?gore=0`.
+This is a visual reconstruction, not an authoritative playback of the
+server's damage model.
 
 ### Camera controls
 
@@ -169,7 +205,13 @@ Svdemo.findGroupIndex(demo.groups, timeMs);
 
 - Only BSP model 0 (the world) is drawn; doors/lifts and other brush submodels
   are not.
-- Player and world models are not loaded; players are box figures.
+- Player models are procedural dummies, not the original Ghoul models.
+- Gore is inferred from the recorded player state, not replayed from server
+  gore-zone/effect data. Hit zones, weapon type and the exact gib severity can
+  differ from the original game, especially when several players are hit in
+  the same tick.
+- Dummy pieces settle on the floor height inferred from the death position;
+  they do not trace BSP geometry, so a piece thrown over a ledge can float.
 - No PVS/occlusion culling: every world face is submitted, which is fine at
   stock map sizes.
 - No fog, dynamic lights, sky rotation or per-vertex model lighting.

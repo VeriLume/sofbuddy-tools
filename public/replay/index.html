@@ -73,6 +73,7 @@
           <canvas id="canvas"></canvas>
           <canvas id="glcanvas"></canvas>
           <div id="hud"></div>
+          <div id="damage"></div>
           <div id="empty">
             <strong>Open a state demo or BSP map</strong>
             <span>
@@ -80,9 +81,10 @@
               a <code>.pak</code> archive, or press <kbd>Load sample</kbd>.
             </span>
             <span>
-              Top-down shows player positions, trails and POV stats.
-              First-person is the flat-shaded canvas view. 3D uses WebGL with
-              real .m32 textures and lightmaps from a loaded pak.
+              Top-down shows player positions, trails, blood pools and POV
+              stats. First-person is the flat-shaded canvas view. 3D uses
+              WebGL with real .m32 textures and lightmaps from a loaded pak,
+              plus procedural dummy actors and reconstructed gore.
             </span>
           </div>
           <div id="toast"></div>
@@ -111,6 +113,7 @@
         <label class="check"><input id="freecam" type="checkbox" /> free cam</label>
         <label class="check"><input id="trails" type="checkbox" checked /> trails</label>
         <label class="check"><input id="cones" type="checkbox" checked /> view cone</label>
+        <label class="check"><input id="gore" type="checkbox" checked /> gore</label>
       </footer>
     </div>
 
@@ -118,6 +121,7 @@
     <script src="bsp.js"></script>
     <script src="m32.js"></script>
     <script src="pak.js"></script>
+    <script src="actors.js"></script>
     <script src="bspgl.js"></script>
     <script src="viewer.js"></script>
   </body>

@@ -3,6 +3,7 @@
   "use strict";
 
   const S = window.Svdemo;
+  const A = window.SofActors || null;
   const COLORS = [
     "#ff6b6b",
     "#4ecdc4",
@@ -31,6 +32,7 @@
     glCanvas: $("glcanvas"),
     stage: $("stage"),
     hud: $("hud"),
+    damage: $("damage"),
     empty: $("empty"),
     toast: $("toast"),
     file: $("file"),
@@ -46,6 +48,7 @@
     freecam: $("freecam"),
     trails: $("trails"),
     cones: $("cones"),
+    gore: $("gore"),
     roster: $("roster"),
     events: $("events"),
     fileLabel: $("file-label"),
@@ -67,6 +70,8 @@
   const state = {
     demo: null,
     label: "",
+    timeline: null,
+    showGore: true,
     bsp: null,
     bspName: "",
     worldSky: null,
@@ -251,6 +256,7 @@
   // ---------------------------------------------------------------------
   function loadDemo(demo, label) {
     state.demo = demo;
+    state.timeline = A ? A.buildTimeline(demo) : null;
     state.label = label;
     state.playing = false;
     state.speed = Number(dom.speed.value) || 1;
@@ -596,7 +602,18 @@
         frame.es && frame.es.modelindex
           ? state.demo.configstrings.get(S.CS.MODELS + frame.es.modelindex)
           : null;
+      const gore = state.timeline
+        ? state.timeline.stateAt(frame.slot, state.timeMs)
+        : null;
+      const status = gore
+        ? gore.gibbed
+          ? "gibbed"
+          : gore.dead
+            ? "dead"
+            : "alive"
+        : "—";
       const extra = [
+        `<div class="hud-line"><span>Status</span><span>${status}</span></div>`,
         skin
           ? `<div class="hud-line"><span>Skin</span><span class="path">${esc(skin)}</span></div>`
           : "",
@@ -767,7 +784,13 @@
 
   function drawPlayer(t, frame, selected) {
     const slot = frame.slot;
-    const color = slotColor(slot);
+    const liveColor = slotColor(slot);
+    const gore = state.timeline
+      ? state.timeline.stateAt(slot, state.timeMs)
+      : null;
+    const dead = Boolean(gore && gore.dead);
+    const gibbed = Boolean(gore && gore.gibbed);
+    const color = dead ? "#8792a2" : liveColor;
     const [sx, sy] = t.toScreen(
       frame.ps.pmove.origin[0],
       frame.ps.pmove.origin[1]
@@ -779,7 +802,7 @@
 
     ctx.save();
 
-    if (frame.es) {
+    if (!dead && frame.es) {
       const [bx, by] = t.toScreen(frame.es.origin[0], frame.es.origin[1]);
       const dx = bx - sx;
       const dy = by - sy;
@@ -792,20 +815,40 @@
       }
     }
 
-    ctx.beginPath();
-    ctx.moveTo(sx, sy);
-    ctx.lineTo(sx + dirX * lineLength, sy + dirY * lineLength);
-    ctx.strokeStyle = hexToRgba(color, selected ? 0.95 : 0.55);
-    ctx.lineWidth = selected ? 2 : 1.25;
-    ctx.stroke();
+    if (!dead) {
+      ctx.beginPath();
+      ctx.moveTo(sx, sy);
+      ctx.lineTo(sx + dirX * lineLength, sy + dirY * lineLength);
+      ctx.strokeStyle = hexToRgba(color, selected ? 0.95 : 0.55);
+      ctx.lineWidth = selected ? 2 : 1.25;
+      ctx.stroke();
+    }
 
     ctx.beginPath();
     ctx.arc(sx, sy, selected ? 8 : 5.5, 0, Math.PI * 2);
-    ctx.fillStyle = color;
+    ctx.fillStyle = gibbed ? "rgba(68, 8, 10, 0.85)" : color;
     ctx.fill();
-    ctx.strokeStyle = selected ? "#ffffff" : "rgba(0, 0, 0, 0.65)";
+    ctx.strokeStyle = gibbed
+      ? "rgba(190, 40, 40, 0.9)"
+      : selected
+        ? "#ffffff"
+        : "rgba(0, 0, 0, 0.65)";
     ctx.lineWidth = selected ? 2 : 1;
     ctx.stroke();
+
+    if (dead) {
+      const r = selected ? 5 : 3.5;
+      ctx.strokeStyle = gibbed
+        ? "rgba(255, 120, 120, 0.8)"
+        : "rgba(255, 255, 255, 0.55)";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(sx - r, sy - r);
+      ctx.lineTo(sx + r, sy + r);
+      ctx.moveTo(sx + r, sy - r);
+      ctx.lineTo(sx - r, sy + r);
+      ctx.stroke();
+    }
 
     if (frame.flags & S.CLIENT_FLAG.SPECTATOR) {
       ctx.beginPath();
@@ -826,7 +869,7 @@
     ctx.lineWidth = 3;
     ctx.strokeStyle = "rgba(0, 0, 0, 0.8)";
     ctx.strokeText(name, sx + 11, sy - 10);
-    ctx.fillStyle = selected ? "#ffffff" : color;
+    ctx.fillStyle = selected ? "#ffffff" : dead ? "#aab2be" : liveColor;
     ctx.fillText(name, sx + 11, sy - 10);
 
     ctx.restore();
@@ -917,7 +960,36 @@
     ctx.restore();
   }
 
+  function drawGoreTopDown(t) {
+    if (!state.timeline || !state.showGore) return;
+    const effects = state.timeline.effectsAt(state.timeMs, false);
+    ctx.save();
+    for (const pool of effects.pools) {
+      if (!(pool.radius > 0.5)) continue;
+      const [sx, sy] = t.toScreen(pool.x, pool.y);
+      const radius = Math.max(1.5, pool.radius * t.scale);
+      const gradient = ctx.createRadialGradient(sx, sy, 0, sx, sy, radius);
+      gradient.addColorStop(0, `rgba(126, 10, 14, ${pool.alpha * 0.9})`);
+      gradient.addColorStop(0.65, `rgba(92, 6, 10, ${pool.alpha * 0.68})`);
+      gradient.addColorStop(1, "rgba(70, 3, 7, 0)");
+      ctx.fillStyle = gradient;
+      ctx.beginPath();
+      ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    for (const piece of effects.pieces) {
+      const [sx, sy] = t.toScreen(piece.x, piece.y);
+      const big = piece.kind === "torso" || piece.kind === "goreBig";
+      ctx.fillStyle = big ? "rgba(105, 10, 12, 0.8)" : "rgba(135, 18, 20, 0.78)";
+      ctx.beginPath();
+      ctx.arc(sx, sy, big ? 2.6 : 1.7, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
   function drawPlayers(t, group) {
+    drawGoreTopDown(t);
     const frames = framesForCurrentGroup(group);
     const slots = Array.from(frames.keys()).sort((a, b) => a - b);
     const selected = slots.filter((slot) => slot === state.pov);
@@ -1056,6 +1128,53 @@
     }
   }
 
+  function drawGoreFirstPerson(proj) {
+    if (!state.timeline || !state.showGore) return;
+    const effects = state.timeline.effectsAt(state.timeMs);
+    const { toCamera, project, near } = proj;
+    ctx.save();
+    for (const pool of effects.pools) {
+      if (!(pool.radius > 0.5)) continue;
+      const center = toCamera([pool.x, pool.y, pool.z]);
+      if (center[2] <= near) continue;
+      const [sx, sy] = project(center);
+      const edge = toCamera([pool.x + pool.radius, pool.y, pool.z]);
+      if (edge[2] <= near) continue;
+      const [ex, ey] = project(edge);
+      const radius = Math.min(420, Math.hypot(ex - sx, ey - sy));
+      if (radius < 1) continue;
+      const gradient = ctx.createRadialGradient(sx, sy, 0, sx, sy, radius);
+      gradient.addColorStop(0, `rgba(126, 10, 14, ${pool.alpha * 0.9})`);
+      gradient.addColorStop(0.65, `rgba(92, 6, 10, ${pool.alpha * 0.65})`);
+      gradient.addColorStop(1, "rgba(70, 3, 7, 0)");
+      ctx.fillStyle = gradient;
+      ctx.beginPath();
+      ctx.ellipse(sx, sy, radius, radius * 0.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    for (const piece of effects.pieces) {
+      const c = toCamera([piece.x, piece.y, piece.z]);
+      if (c[2] <= near) continue;
+      const [sx, sy] = project(c);
+      const big = piece.kind === "torso" || piece.kind === "goreBig";
+      ctx.fillStyle = big ? "rgba(116, 12, 14, 0.85)" : "rgba(150, 22, 24, 0.82)";
+      ctx.beginPath();
+      ctx.arc(sx, sy, big ? 3.2 : 2.2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    for (const particle of effects.particles) {
+      const c = toCamera([particle.x, particle.y, particle.z]);
+      if (c[2] <= near) continue;
+      const [sx, sy] = project(c);
+      const radius = Math.max(0.7, Math.min(5, (particle.size / c[2]) * 260));
+      ctx.fillStyle = `rgba(140, 16, 18, ${particle.alpha * 0.8})`;
+      ctx.beginPath();
+      ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
   function drawFirstPerson() {
     const group = currentGroup();
     const frames = group ? framesForCurrentGroup(group) : null;
@@ -1110,6 +1229,7 @@
     if (state.bsp) {
       drawBspFirstPerson(proj);
     }
+    drawGoreFirstPerson(proj);
 
     const clipSegment = (a, b) => {
       const aIn = a[2] > near;
@@ -1266,28 +1386,46 @@
     }
     if (!eye) return;
 
-    const players = [];
-    if (frames) {
+    const actors = { body: [], pieces: [], pools: [], particles: [] };
+    if (frames && state.timeline) {
       for (const [slot, f] of frames) {
-        if (slot === state.pov && !state.freeLook) continue;
         if (f.flags & S.CLIENT_FLAG.SPECTATOR) continue;
-        const base = f.es ? f.es.origin : f.ps.pmove.origin;
-        if (!base) continue;
-        const yaw = f.es ? f.es.angles[1] : f.ps.viewangles[1];
-        players.push({
+        const pmType = f.ps && f.ps.pmove ? f.ps.pmove.pmType : 0;
+        if (pmType === 2 || pmType === 7) continue;
+        const hideBody = slot === state.pov && !state.freeLook;
+        const sample = state.timeline.sample(
           slot,
-          origin: base,
-          yaw: yaw || 0,
-          color: hexToRgb(slotColor(slot)),
-        });
+          state.timeMs,
+          f,
+          hexToRgb(slotColor(slot))
+        );
+        if (!hideBody) {
+          for (const item of sample.body) actors.body.push(item);
+        }
+        if (state.showGore) {
+          for (const item of sample.pieces) actors.pieces.push(item);
+          for (const item of sample.pools) actors.pools.push(item);
+          for (const item of sample.particles) actors.particles.push(item);
+        }
       }
     }
     const time = state.demo ? state.timeMs / 1000 : performance.now() / 1000;
-    glRenderer.render({ eye, angles, fov }, players, time);
+    glRenderer.render({ eye, angles, fov }, actors, time);
+  }
+
+  function updateDamageOverlay() {
+    let opacity = 0;
+    // Only while playing: when paused, the flash would otherwise stick at
+    // whatever frame the user stopped on.
+    if (state.playing && state.demo && state.timeline && state.pov != null) {
+      opacity = state.timeline.damageFlashAt(state.pov, state.timeMs);
+    }
+    dom.damage.style.opacity = String(Math.min(0.92, opacity));
   }
 
   function draw() {
     if (!ctx) return;
+    updateDamageOverlay();
     if (state.viewMode === "3d") {
       draw3d();
       return;
@@ -1392,6 +1530,7 @@
     }
     state.playing = !state.playing;
     updatePlayButton();
+    updateDamageOverlay();
   }
 
   function step(delta) {
@@ -1569,6 +1708,11 @@
     draw();
   });
 
+  dom.gore.addEventListener("change", () => {
+    state.showGore = dom.gore.checked;
+    draw();
+  });
+
   window.addEventListener("keydown", (event) => {
     const tag = (event.target && event.target.tagName) || "";
     if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
@@ -1693,6 +1837,10 @@
 
   // `?sample=1&t=6000&play=1` makes screenshots and quick demos one URL away.
   const params = new URLSearchParams(window.location.search);
+  if (params.get("gore") === "0") {
+    dom.gore.checked = false;
+    state.showGore = false;
+  }
   if (params.get("free") === "1") {
     dom.freecam.checked = true;
     state.freeLook = true;

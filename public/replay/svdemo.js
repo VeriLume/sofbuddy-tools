@@ -817,9 +817,35 @@
     });
 
     const ticks = 120;
+    const alivePos = new Map();
     for (let i = 0; i <= ticks; i++) {
       const timeMs = i * 100;
       for (let slot = 1; slot <= 3; slot++) {
+        // The sample now includes one ordinary death + respawn (slot 2) and
+        // one gib (slot 3), so the dummy actor and gore paths are visible
+        // without a real recording.
+        let health = 100;
+        let pmType = 0;
+        let damageLoc = 0;
+        let damageDir = 0;
+        if (slot === 2 && i >= 52 && i < 72) {
+          health = 0;
+          pmType = 3;
+        }
+        if (slot === 2 && i === 52) {
+          damageLoc = 0x01;
+          damageDir = 0x10;
+        }
+        if (slot === 3 && i >= 86) {
+          health = -130;
+          pmType = 3;
+        }
+        if (slot === 3 && i === 86) {
+          damageLoc = 0x20;
+          damageDir = 0x04;
+        }
+        const dead = health <= 0;
+
         const a = (timeMs / 1000) * 0.7 + slot * 2.1;
         let x;
         let y;
@@ -831,11 +857,16 @@
           x = Math.cos(a) * radius + (slot - 2) * 90;
           y = Math.sin(a) * radius;
         }
+        if (dead && alivePos.has(slot)) {
+          [x, y] = alivePos.get(slot);
+        } else if (!dead) {
+          alivePos.set(slot, [x, y]);
+        }
         const yaw = (Math.atan2(Math.cos(a), -Math.sin(a)) * 180) / Math.PI;
-        const speed = slot === 2 ? 220 : 180;
+        const speed = dead ? 0 : slot === 2 ? 220 : 180;
         const ps = makePS({
           pmove: {
-            pmType: slot === 3 ? 2 : 0,
+            pmType,
             origin: [x, y, 0],
             velocity: [
               -Math.sin(a) * speed,
@@ -848,11 +879,13 @@
             yaw,
             0,
           ],
-          viewoffset: [0, 0, slot === 3 ? 30 : 22],
+          viewoffset: [0, 0, 22],
           fov: 90,
+          damageLoc,
+          damageDir,
           stats: [
             0,
-            100 - ((i * (slot + 1)) % 45),
+            health,
             30,
             90,
             30,

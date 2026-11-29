@@ -5,7 +5,8 @@ Browser tools for **Soldier of Fortune 1**:
 - **Entity editor** — open a `.bsp`, drag entity markers in 3D, edit key/values
   and spawnflags, and export a Quake entity string.
 - **Replay viewer** — play back `.sbd` server-side state demos in top-down,
-  flat first-person or a WebGL2 textured 3D view.
+  flat first-person or a WebGL2 textured 3D view, with procedural dummy actors
+  and reconstructed gore (dismemberment, head explosions, gibs and blood).
 
 Prefer pictures? Start with **[HUMANS.md](HUMANS.md)**.
 

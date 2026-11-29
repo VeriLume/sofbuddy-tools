@@ -93,25 +93,18 @@
     return out;
   }
 
-  function modelMatrix(out, origin, yawDeg) {
-    const a = (yawDeg * Math.PI) / 180;
-    const c = Math.cos(a);
-    const s = Math.sin(a);
-    out[0] = c;
-    out[1] = s;
-    out[2] = 0;
-    out[3] = 0;
-    out[4] = -s;
-    out[5] = c;
-    out[6] = 0;
-    out[7] = 0;
-    out[8] = 0;
-    out[9] = 0;
+  function diskMatrix(out, x, y, z, radius, angle) {
+    const c = Math.cos(angle);
+    const s = Math.sin(angle);
+    out.fill(0);
+    out[0] = c * radius;
+    out[1] = s * radius;
+    out[4] = -s * radius;
+    out[5] = c * radius;
     out[10] = 1;
-    out[11] = 0;
-    out[12] = origin[0];
-    out[13] = origin[1];
-    out[14] = origin[2];
+    out[12] = x;
+    out[13] = y;
+    out[14] = z;
     out[15] = 1;
     return out;
   }
@@ -137,49 +130,184 @@
   }
 
   // ---------------------------------------------------------------------
-  // Geometry helpers.
+  // Geometry helpers. The dummy actors and gore pieces are built entirely
+  // from these primitives; no game model or art asset is used.
   // ---------------------------------------------------------------------
-  function boxTriangles(out, sx, sy, sz, cz, shade) {
-    const x = sx / 2;
-    const y = sy / 2;
-    const z0 = cz - sz / 2;
-    const z1 = cz + sz / 2;
-    const p = [
-      [-x, -y, z0],
-      [x, -y, z0],
-      [x, y, z0],
-      [-x, y, z0],
-      [-x, -y, z1],
-      [x, -y, z1],
-      [x, y, z1],
-      [-x, y, z1],
-    ];
-    const faces = [
-      [4, 5, 6, 7, [0, 0, 1]],
-      [1, 0, 3, 2, [0, 0, -1]],
-      [5, 1, 2, 6, [1, 0, 0]],
-      [0, 4, 7, 3, [-1, 0, 0]],
-      [7, 6, 2, 3, [0, 1, 0]],
-      [0, 1, 5, 4, [0, -1, 0]],
-    ];
-    for (const [a, b, c, d, n] of faces) {
-      for (const vi of [a, b, c, a, c, d]) {
-        out.push(p[vi][0], p[vi][1], p[vi][2], n[0], n[1], n[2], shade);
-      }
-    }
+  function addVertex(out, p, n, shade) {
+    out.push(p[0], p[1], p[2], n[0], n[1], n[2], shade);
   }
 
-  function soldierMesh() {
+  function faceNormal(a, b, c) {
+    const ux = b[0] - a[0];
+    const uy = b[1] - a[1];
+    const uz = b[2] - a[2];
+    const vx = c[0] - a[0];
+    const vy = c[1] - a[1];
+    const vz = c[2] - a[2];
+    let nx = uy * vz - uz * vy;
+    let ny = uz * vx - ux * vz;
+    let nz = ux * vy - uy * vx;
+    const len = Math.hypot(nx, ny, nz);
+    if (len < 1e-6) return [0, 0, 1];
+    nx /= len;
+    ny /= len;
+    nz /= len;
+    return [nx, ny, nz];
+  }
+
+  function addTri(out, a, b, c, shade) {
+    const n = faceNormal(a, b, c);
+    addVertex(out, a, n, shade);
+    addVertex(out, b, n, shade);
+    addVertex(out, c, n, shade);
+  }
+
+  function addQuad(out, a, b, c, d, shade) {
+    addTri(out, a, b, c, shade);
+    addTri(out, a, c, d, shade);
+  }
+
+  function boxMesh() {
     const out = [];
-    boxTriangles(out, 20, 14, 18, -15, 0.66); // legs
-    boxTriangles(out, 26, 17, 24, 6, 1.0); // torso
-    boxTriangles(out, 12, 12, 12, 24, 0.86); // head
-    boxTriangles(out, 4, 4, 4, 24, 0.78); // facing marker, moved below
-    // The marker box is centred; shift its vertices forward instead of
-    // rebuilding the helper: x += 14.
-    const count = out.length / 7;
-    const markerStart = count - 36;
-    for (let i = markerStart; i < count; i++) out[i * 7] += 14;
+    const x = 0.5;
+    const y = 0.5;
+    const z = 0.5;
+    const p = [
+      [-x, -y, -z],
+      [x, -y, -z],
+      [x, y, -z],
+      [-x, y, -z],
+      [-x, -y, z],
+      [x, -y, z],
+      [x, y, z],
+      [-x, y, z],
+    ];
+    const faces = [
+      [4, 5, 6, 7],
+      [1, 0, 3, 2],
+      [5, 1, 2, 6],
+      [0, 4, 7, 3],
+      [7, 6, 2, 3],
+      [0, 1, 5, 4],
+    ];
+    for (const [a, b, c, d] of faces) addQuad(out, p[a], p[b], p[c], p[d], 1);
+    return new Float32Array(out);
+  }
+
+  function tubeMesh(segments, topRadius, bottomRadius) {
+    const out = [];
+    const ring = (z, radius) => {
+      const points = [];
+      for (let i = 0; i < segments; i++) {
+        const angle = (i / segments) * Math.PI * 2;
+        points.push([Math.cos(angle) * radius, Math.sin(angle) * radius, z]);
+      }
+      return points;
+    };
+    const top = ring(0, topRadius);
+    const bottom = ring(-1, bottomRadius);
+    for (let i = 0; i < segments; i++) {
+      const j = (i + 1) % segments;
+      addQuad(out, top[i], top[j], bottom[j], bottom[i], 1);
+    }
+    const topCenter = [0, 0, 0];
+    const bottomCenter = [0, 0, -1];
+    for (let i = 0; i < segments; i++) {
+      const j = (i + 1) % segments;
+      addTri(out, topCenter, top[i], top[j], 1);
+      addTri(out, bottomCenter, bottom[j], bottom[i], 1);
+    }
+    return new Float32Array(out);
+  }
+
+  function torsoMesh(segments) {
+    const out = [];
+    const rings = [
+      { z: -0.5, rx: 0.42, ry: 0.42 },
+      { z: -0.15, rx: 0.38, ry: 0.38 },
+      { z: 0.2, rx: 0.5, ry: 0.46 },
+      { z: 0.5, rx: 0.55, ry: 0.48 },
+    ];
+    const points = rings.map((ring) => {
+      const list = [];
+      for (let i = 0; i < segments; i++) {
+        const angle = (i / segments) * Math.PI * 2;
+        list.push([
+          Math.cos(angle) * ring.rx,
+          Math.sin(angle) * ring.ry,
+          ring.z,
+        ]);
+      }
+      return list;
+    });
+    for (let r = 0; r < rings.length - 1; r++) {
+      const lower = points[r];
+      const upper = points[r + 1];
+      for (let i = 0; i < segments; i++) {
+        const j = (i + 1) % segments;
+        addQuad(out, lower[i], lower[j], upper[j], upper[i], 1);
+      }
+    }
+    const bottomCenter = [0, 0, rings[0].z];
+    const topCenter = [0, 0, rings[rings.length - 1].z];
+    const bottom = points[0];
+    const top = points[points.length - 1];
+    for (let i = 0; i < segments; i++) {
+      const j = (i + 1) % segments;
+      addTri(out, bottomCenter, bottom[j], bottom[i], 1);
+      addTri(out, topCenter, top[i], top[j], 1);
+    }
+    return new Float32Array(out);
+  }
+
+  function headMesh(latSegments, lonSegments) {
+    const out = [];
+    const rings = [];
+    for (let lat = 1; lat < latSegments; lat++) {
+      const phi = -Math.PI / 2 + (lat / latSegments) * Math.PI;
+      const radius = Math.cos(phi);
+      const z = Math.sin(phi);
+      const ring = [];
+      for (let lon = 0; lon < lonSegments; lon++) {
+        const angle = (lon / lonSegments) * Math.PI * 2;
+        ring.push([
+          Math.cos(angle) * radius,
+          Math.sin(angle) * radius,
+          z,
+        ]);
+      }
+      rings.push(ring);
+    }
+    const bottom = [0, 0, -1];
+    const top = [0, 0, 1];
+    for (let i = 0; i < lonSegments; i++) {
+      const j = (i + 1) % lonSegments;
+      addTri(out, bottom, rings[0][j], rings[0][i], 1);
+      addTri(out, top, rings[rings.length - 1][i], rings[rings.length - 1][j], 1);
+    }
+    for (let r = 0; r < rings.length - 1; r++) {
+      const lower = rings[r];
+      const upper = rings[r + 1];
+      for (let i = 0; i < lonSegments; i++) {
+        const j = (i + 1) % lonSegments;
+        addQuad(out, lower[i], lower[j], upper[j], upper[i], 1);
+      }
+    }
+    return new Float32Array(out);
+  }
+
+  function diskMesh(segments) {
+    const out = [];
+    const center = [0, 0, 0];
+    const ring = [];
+    for (let i = 0; i < segments; i++) {
+      const angle = (i / segments) * Math.PI * 2;
+      ring.push([Math.cos(angle), Math.sin(angle), 0]);
+    }
+    for (let i = 0; i < segments; i++) {
+      const j = (i + 1) % segments;
+      addTri(out, center, ring[i], ring[j], 1);
+    }
     return new Float32Array(out);
   }
 
@@ -219,23 +347,6 @@
       }
     }
     return new Float32Array(out);
-  }
-
-  function hsvColor(slot) {
-    const hue = ((Math.max(1, slot) - 1) * 137.508) % 360;
-    const c = 0.62;
-    const x = c * (1 - Math.abs(((hue / 60) % 2) - 1));
-    const m = 0.28;
-    let r = 0;
-    let g = 0;
-    let b = 0;
-    if (hue < 60) [r, g, b] = [c, x, 0];
-    else if (hue < 120) [r, g, b] = [x, c, 0];
-    else if (hue < 180) [r, g, b] = [0, c, x];
-    else if (hue < 240) [r, g, b] = [0, x, c];
-    else if (hue < 300) [r, g, b] = [x, 0, c];
-    else [r, g, b] = [c, 0, x];
-    return [r + m, g + m, b + m];
   }
 
   function styleRgb(face) {
@@ -360,13 +471,40 @@ void main() {
 precision highp float;
 uniform vec3 u_color;
 uniform vec3 u_light;
+uniform float u_alpha;
 in vec3 v_normal;
 in float v_shade;
 out vec4 outColor;
 void main() {
   vec3 n = normalize(v_normal);
   float d = 0.48 + 0.52 * abs(dot(n, normalize(u_light)));
-  outColor = vec4(u_color * d * v_shade, 1.0);
+  outColor = vec4(u_color * d * v_shade, u_alpha);
+}`;
+
+  const PARTICLE_VS = `#version 300 es
+in vec3 a_pos;
+in float a_size;
+in vec4 a_color;
+uniform mat4 u_mvp;
+uniform float u_pixelScale;
+out vec4 v_color;
+void main() {
+  vec4 clip = u_mvp * vec4(a_pos, 1.0);
+  gl_Position = clip;
+  gl_PointSize = clamp(a_size * u_pixelScale / max(0.001, clip.w), 1.0, 96.0);
+  v_color = a_color;
+}`;
+
+  const PARTICLE_FS = `#version 300 es
+precision highp float;
+in vec4 v_color;
+out vec4 outColor;
+void main() {
+  vec2 d = gl_PointCoord - vec2(0.5);
+  float r2 = dot(d, d);
+  if (r2 > 0.25) discard;
+  float alpha = v_color.a * (1.0 - smoothstep(0.02, 0.25, r2));
+  outColor = vec4(v_color.rgb, alpha);
 }`;
 
   function compile(gl, type, source) {
@@ -422,11 +560,13 @@ void main() {
 
     let world;
     let actor;
+    let particle;
     let sky;
     let skybox;
     try {
       world = program(gl, WORLD_VS, WORLD_FS);
       actor = program(gl, ACTOR_VS, ACTOR_FS);
+      particle = program(gl, PARTICLE_VS, PARTICLE_FS);
       sky = program(gl, SKY_VS, SKY_FS);
       skybox = program(gl, SKYBOX_VS, SKYBOX_FS);
     } catch (error) {
@@ -464,23 +604,52 @@ void main() {
     gl.vertexAttribPointer(skyboxUv, 2, gl.FLOAT, false, skyboxStride, 12);
     gl.bindVertexArray(null);
 
-    const actorVao = gl.createVertexArray();
-    const actorBuffer = gl.createBuffer();
-    gl.bindVertexArray(actorVao);
-    gl.bindBuffer(gl.ARRAY_BUFFER, actorBuffer);
-    gl.bufferData(gl.ARRAY_BUFFER, soldierMesh(), gl.STATIC_DRAW);
-    const stride = 7 * 4;
-    const actorPos = gl.getAttribLocation(actor.program, "a_pos");
-    const actorNormal = gl.getAttribLocation(actor.program, "a_normal");
-    const actorShade = gl.getAttribLocation(actor.program, "a_shade");
-    gl.enableVertexAttribArray(actorPos);
-    gl.vertexAttribPointer(actorPos, 3, gl.FLOAT, false, stride, 0);
-    gl.enableVertexAttribArray(actorNormal);
-    gl.vertexAttribPointer(actorNormal, 3, gl.FLOAT, false, stride, 12);
-    gl.enableVertexAttribArray(actorShade);
-    gl.vertexAttribPointer(actorShade, 1, gl.FLOAT, false, stride, 24);
+    function createMesh(data) {
+      const vao = gl.createVertexArray();
+      const buffer = gl.createBuffer();
+      gl.bindVertexArray(vao);
+      gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+      gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+      const stride = 7 * 4;
+      const pos = gl.getAttribLocation(actor.program, "a_pos");
+      const normal = gl.getAttribLocation(actor.program, "a_normal");
+      const shade = gl.getAttribLocation(actor.program, "a_shade");
+      gl.enableVertexAttribArray(pos);
+      gl.vertexAttribPointer(pos, 3, gl.FLOAT, false, stride, 0);
+      gl.enableVertexAttribArray(normal);
+      gl.vertexAttribPointer(normal, 3, gl.FLOAT, false, stride, 12);
+      gl.enableVertexAttribArray(shade);
+      gl.vertexAttribPointer(shade, 1, gl.FLOAT, false, stride, 24);
+      gl.bindVertexArray(null);
+      return { vao, buffer, count: data.length / 7 };
+    }
+
+    const actorMeshes = {
+      box: createMesh(boxMesh()),
+      limb: createMesh(tubeMesh(10, 1, 0.78)),
+      torso: createMesh(torsoMesh(10)),
+      head: createMesh(headMesh(7, 12)),
+      disk: createMesh(diskMesh(22)),
+    };
+
+    const MAX_PARTICLES = 4096;
+    const particleData = new Float32Array(MAX_PARTICLES * 8);
+    const particleVao = gl.createVertexArray();
+    const particleBuffer = gl.createBuffer();
+    gl.bindVertexArray(particleVao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, particleBuffer);
+    gl.bufferData(gl.ARRAY_BUFFER, particleData.byteLength, gl.DYNAMIC_DRAW);
+    const particleStride = 8 * 4;
+    const particlePos = gl.getAttribLocation(particle.program, "a_pos");
+    const particleSize = gl.getAttribLocation(particle.program, "a_size");
+    const particleColor = gl.getAttribLocation(particle.program, "a_color");
+    gl.enableVertexAttribArray(particlePos);
+    gl.vertexAttribPointer(particlePos, 3, gl.FLOAT, false, particleStride, 0);
+    gl.enableVertexAttribArray(particleSize);
+    gl.vertexAttribPointer(particleSize, 1, gl.FLOAT, false, particleStride, 12);
+    gl.enableVertexAttribArray(particleColor);
+    gl.vertexAttribPointer(particleColor, 4, gl.FLOAT, false, particleStride, 16);
     gl.bindVertexArray(null);
-    const actorVertices = soldierMesh().length / 7;
 
     const api = {
       canvas,
@@ -1055,7 +1224,8 @@ void main() {
       return { width, height };
     };
 
-    api.render = (camera, players, timeSeconds) => {
+    api.render = (camera, scene, timeSeconds) => {
+      const actors = scene && !Array.isArray(scene) ? scene : {};
       const map = api.map;
       const { width, height } = api.resize();
       gl.viewport(0, 0, width, height);
@@ -1128,19 +1298,23 @@ void main() {
 
       for (const batch of api.batches) drawBatch(batch);
 
-      if (players && players.length) {
+      const body = actors.body || [];
+      const pieces = actors.pieces || [];
+      if (body.length || pieces.length) {
         gl.useProgram(actor.program);
         const ua = actor.uniforms;
         gl.uniformMatrix4fv(ua.u_mvp, false, mvp);
         gl.uniform3fv(ua.u_light, LIGHT_DIR);
-        gl.bindVertexArray(actorVao);
-        for (const player of players) {
-          const color = player.color || hsvColor(player.slot);
-          gl.uniform3f(ua.u_color, color[0], color[1], color[2]);
-          modelMatrix(model, player.origin, player.yaw || 0);
-          gl.uniformMatrix4fv(ua.u_model, false, model);
-          gl.drawArrays(gl.TRIANGLES, 0, actorVertices);
-        }
+        gl.uniform1f(ua.u_alpha, 1);
+        const drawActor = (item) => {
+          const mesh = actorMeshes[item.mesh] || actorMeshes.box;
+          gl.uniform3fv(ua.u_color, item.color || [0.7, 0.7, 0.7]);
+          gl.uniformMatrix4fv(ua.u_model, false, item.matrix);
+          gl.bindVertexArray(mesh.vao);
+          gl.drawArrays(gl.TRIANGLES, 0, mesh.count);
+        };
+        for (const item of body) drawActor(item);
+        for (const item of pieces) drawActor(item);
         gl.bindVertexArray(null);
       }
 
@@ -1159,6 +1333,82 @@ void main() {
           })
           .sort((a, b) => b.d - a.d);
         for (const item of sorted) drawBatch(item.batch);
+        gl.depthMask(true);
+        gl.disable(gl.BLEND);
+      }
+
+      const pools = actors.pools || [];
+      if (pools.length) {
+        gl.useProgram(actor.program);
+        const ua = actor.uniforms;
+        gl.uniformMatrix4fv(ua.u_mvp, false, mvp);
+        gl.uniform3fv(ua.u_light, LIGHT_DIR);
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+        gl.depthMask(false);
+        gl.enable(gl.POLYGON_OFFSET_FILL);
+        gl.polygonOffset(-2, -4);
+        gl.bindVertexArray(actorMeshes.disk.vao);
+        for (const pool of pools) {
+          if (!(pool.radius > 0.01)) continue;
+          const angle = ((pool.seed || 0) % 628) / 100;
+          diskMatrix(model, pool.x, pool.y, pool.z, pool.radius, angle);
+          gl.uniformMatrix4fv(ua.u_model, false, model);
+          gl.uniform3f(ua.u_color, 0.42, 0.025, 0.03);
+          gl.uniform1f(ua.u_alpha, pool.alpha * 0.95);
+          gl.drawArrays(gl.TRIANGLES, 0, actorMeshes.disk.count);
+          diskMatrix(
+            model,
+            pool.x,
+            pool.y,
+            pool.z + 0.04,
+            pool.radius * 0.58,
+            angle + 0.7
+          );
+          gl.uniformMatrix4fv(ua.u_model, false, model);
+          gl.uniform3f(ua.u_color, 0.22, 0.012, 0.014);
+          gl.uniform1f(ua.u_alpha, pool.alpha * 0.8);
+          gl.drawArrays(gl.TRIANGLES, 0, actorMeshes.disk.count);
+        }
+        gl.bindVertexArray(null);
+        gl.disable(gl.POLYGON_OFFSET_FILL);
+        gl.depthMask(true);
+        gl.disable(gl.BLEND);
+      }
+
+      const particles = actors.particles || [];
+      if (particles.length) {
+        const count = Math.min(MAX_PARTICLES, particles.length);
+        for (let i = 0; i < count; i++) {
+          const particle = particles[i];
+          const offset = i * 8;
+          particleData[offset] = particle.x;
+          particleData[offset + 1] = particle.y;
+          particleData[offset + 2] = particle.z;
+          particleData[offset + 3] = particle.size;
+          particleData[offset + 4] = particle.color[0];
+          particleData[offset + 5] = particle.color[1];
+          particleData[offset + 6] = particle.color[2];
+          particleData[offset + 7] = particle.alpha;
+        }
+        gl.useProgram(particle.program);
+        gl.uniformMatrix4fv(particle.uniforms.u_mvp, false, mvp);
+        gl.uniform1f(
+          particle.uniforms.u_pixelScale,
+          height * 0.5 * proj[5]
+        );
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+        gl.depthMask(false);
+        gl.bindVertexArray(particleVao);
+        gl.bindBuffer(gl.ARRAY_BUFFER, particleBuffer);
+        gl.bufferSubData(
+          gl.ARRAY_BUFFER,
+          0,
+          particleData.subarray(0, count * 8)
+        );
+        gl.drawArrays(gl.POINTS, 0, count);
+        gl.bindVertexArray(null);
         gl.depthMask(true);
         gl.disable(gl.BLEND);
       }
@@ -1185,10 +1435,15 @@ void main() {
       gl.deleteVertexArray(skyVao);
       gl.deleteBuffer(skyboxBuffer);
       gl.deleteVertexArray(skyboxVao);
-      gl.deleteBuffer(actorBuffer);
-      gl.deleteVertexArray(actorVao);
+      for (const mesh of Object.values(actorMeshes)) {
+        gl.deleteBuffer(mesh.buffer);
+        gl.deleteVertexArray(mesh.vao);
+      }
+      gl.deleteBuffer(particleBuffer);
+      gl.deleteVertexArray(particleVao);
       gl.deleteProgram(world.program);
       gl.deleteProgram(actor.program);
+      gl.deleteProgram(particle.program);
       gl.deleteProgram(sky.program);
       gl.deleteProgram(skybox.program);
       api.disposed = true;
