@@ -1,0 +1,7 @@
+textures/sky/ny1
+textures/sky/ny2
+textures/sky/ny1
+textures/sky/ny2
+textures/sky/ny_up
+none
+

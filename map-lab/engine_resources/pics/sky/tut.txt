@@ -1,0 +1,7 @@
+textures/sky/tut_side
+textures/sky/tut_side
+textures/sky/tut_side
+textures/sky/tut_side
+textures/sky/tut_up
+none
+

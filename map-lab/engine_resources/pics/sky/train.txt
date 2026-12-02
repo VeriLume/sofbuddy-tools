@@ -1,0 +1,7 @@
+textures/sky/train_sides
+textures/sky/train_sides
+textures/sky/train_sides
+textures/sky/train_sides
+textures/sky/train_top
+none
+

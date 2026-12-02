@@ -1,0 +1,6503 @@
+{
+  "generatedAt": "2026-12-02T09:51:07.290Z",
+  "root": "examples",
+  "count": 116,
+  "entries": [
+    {
+      "category": "tiny",
+      "path": "examples/tiny/god-subway/-god-subway.bsp",
+      "name": "-god-subway",
+      "type": "bsp",
+      "bytes": 391036,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 3,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 3,
+        "ammo": 0,
+        "health": 0,
+        "armor": 2,
+        "items": 9,
+        "lights": 26
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 3,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 3,
+        "ammo": 0,
+        "health": 0,
+        "armor": 2,
+        "items": 9,
+        "lights": 26
+      },
+      "bounds": {
+        "minX": -336,
+        "minY": -1608,
+        "minZ": -424,
+        "maxX": 2512,
+        "maxY": 400,
+        "maxZ": 456
+      },
+      "faces": 736,
+      "entities": 72,
+      "textures": 30
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/r-b-kampgrounds/[r&b]kampgrounds.bsp",
+      "name": "[r&b]kampgrounds",
+      "type": "bsp",
+      "bytes": 3891112,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 15,
+        "ammo": 0,
+        "health": 2,
+        "armor": 2,
+        "items": 26,
+        "lights": 14
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 15,
+        "ammo": 0,
+        "health": 2,
+        "armor": 2,
+        "items": 26,
+        "lights": 14
+      },
+      "bounds": {
+        "minX": -2064,
+        "minY": -1232,
+        "minZ": -440,
+        "maxX": 2064,
+        "maxY": 1232,
+        "maxZ": 576
+      },
+      "faces": 10244,
+      "entities": 134,
+      "textures": 105
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/bordelctf/bordelctf.bsp",
+      "name": "bordelctf",
+      "type": "bsp",
+      "bytes": 388448,
+      "counts": {
+        "flags": 2,
+        "bases": 8,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 2,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 10,
+        "armor": 3,
+        "items": 45,
+        "lights": 12
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 4,
+          "team2": 4,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 2,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 10,
+        "armor": 3,
+        "items": 45,
+        "lights": 12
+      },
+      "bounds": {
+        "minX": -256,
+        "minY": -1040,
+        "minZ": -112,
+        "maxX": 272,
+        "maxY": 1824,
+        "maxZ": 240
+      },
+      "faces": 1060,
+      "entities": 87,
+      "textures": 32
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/boxctf/boxctf.bsp",
+      "name": "boxctf",
+      "type": "bsp",
+      "bytes": 202076,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 6,
+        "health": 6,
+        "armor": 2,
+        "items": 34,
+        "lights": 12
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 6,
+        "health": 6,
+        "armor": 2,
+        "items": 34,
+        "lights": 12
+      },
+      "bounds": {
+        "minX": -786,
+        "minY": -240,
+        "minZ": -112,
+        "maxX": 278,
+        "maxY": 848,
+        "maxZ": 112
+      },
+      "faces": 566,
+      "entities": 62,
+      "textures": 15
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/buddysctf2--build_135/buddysctf2-[build_135].bsp",
+      "name": "buddysctf2-[build_135]",
+      "type": "bsp",
+      "bytes": 1455328,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 0,
+        "health": 8,
+        "armor": 4,
+        "items": 49,
+        "lights": 22
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 0,
+        "health": 8,
+        "armor": 4,
+        "items": 49,
+        "lights": 22
+      },
+      "bounds": {
+        "minX": -272,
+        "minY": -208,
+        "minZ": -128,
+        "maxX": 1680,
+        "maxY": 1360,
+        "maxZ": 576
+      },
+      "faces": 4674,
+      "entities": 84,
+      "textures": 41
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/castle_blades/castle_blades.bsp",
+      "name": "castle_blades",
+      "type": "bsp",
+      "bytes": 348876,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 6,
+        "ammo": 4,
+        "health": 2,
+        "armor": 2,
+        "items": 20,
+        "lights": 4
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 6,
+        "ammo": 4,
+        "health": 2,
+        "armor": 2,
+        "items": 20,
+        "lights": 4
+      },
+      "bounds": {
+        "minX": -448,
+        "minY": -3392,
+        "minZ": -80,
+        "maxX": 544,
+        "maxY": 208,
+        "maxZ": 144
+      },
+      "faces": 426,
+      "entities": 84,
+      "textures": 10
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/chaos_pawnshop_ctf/chaos_pawnshop_ctf.bsp",
+      "name": "chaos_pawnshop_ctf",
+      "type": "bsp",
+      "bytes": 3714368,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 16,
+        "team2Spawns": 16,
+        "dmSpawns": 30,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 1,
+        "health": 16,
+        "armor": 4,
+        "items": 61,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 16,
+        "team2Spawns": 16,
+        "dmSpawns": 30,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 1,
+        "health": 16,
+        "armor": 4,
+        "items": 61,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -976,
+        "minY": -1520,
+        "minZ": -40,
+        "maxX": 976,
+        "maxY": 1488,
+        "maxZ": 696
+      },
+      "faces": 7290,
+      "entities": 148,
+      "textures": 95
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/chctf1/chctf1.bsp",
+      "name": "chctf1",
+      "type": "bsp",
+      "bytes": 132724,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 0,
+        "health": 4,
+        "armor": 2,
+        "items": 24,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 0,
+        "health": 4,
+        "armor": 2,
+        "items": 24,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -1376,
+        "minY": -1104,
+        "minZ": -112,
+        "maxX": 464,
+        "maxY": 208,
+        "maxZ": 240
+      },
+      "faces": 206,
+      "entities": 45,
+      "textures": 6
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/chctf2/chctf2.bsp",
+      "name": "chctf2",
+      "type": "bsp",
+      "bytes": 131400,
+      "counts": {
+        "flags": 2,
+        "bases": 8,
+        "team1Spawns": 6,
+        "team2Spawns": 7,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 0,
+        "health": 2,
+        "armor": 3,
+        "items": 30,
+        "lights": 7
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 4,
+          "team2": 4,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 7,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 0,
+        "health": 2,
+        "armor": 3,
+        "items": 30,
+        "lights": 7
+      },
+      "bounds": {
+        "minX": -1728,
+        "minY": -256,
+        "minZ": -112,
+        "maxX": 816,
+        "maxY": 256,
+        "maxZ": 368
+      },
+      "faces": 378,
+      "entities": 61,
+      "textures": 12
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/closekarters/closekarters.bsp",
+      "name": "closekarters",
+      "type": "bsp",
+      "bytes": 506864,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 5,
+        "ammo": 6,
+        "health": 0,
+        "armor": 0,
+        "items": 21,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 5,
+        "ammo": 6,
+        "health": 0,
+        "armor": 0,
+        "items": 21,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -536,
+        "minY": -592,
+        "minZ": -136,
+        "maxX": 984,
+        "maxY": 656,
+        "maxZ": 440
+      },
+      "faces": 1071,
+      "entities": 42,
+      "textures": 32
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/complex23/complex23.bsp",
+      "name": "complex23",
+      "type": "bsp",
+      "bytes": 599968,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 19,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 16,
+        "health": 12,
+        "armor": 6,
+        "items": 60,
+        "lights": 73
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 19,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 16,
+        "health": 12,
+        "armor": 6,
+        "items": 60,
+        "lights": 73
+      },
+      "bounds": {
+        "minX": -1676,
+        "minY": -304,
+        "minZ": -112,
+        "maxX": 640,
+        "maxY": 816,
+        "maxZ": 392
+      },
+      "faces": 1711,
+      "entities": 174,
+      "textures": 48
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/crate_ctf_v1/crate_ctf_v1.bsp",
+      "name": "crate_ctf_v1",
+      "type": "bsp",
+      "bytes": 363268,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 4,
+        "armor": 10,
+        "items": 36,
+        "lights": 35
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 4,
+        "armor": 10,
+        "items": 36,
+        "lights": 35
+      },
+      "bounds": {
+        "minX": -1248,
+        "minY": -528,
+        "minZ": -656,
+        "maxX": 912,
+        "maxY": 528,
+        "maxZ": 400
+      },
+      "faces": 536,
+      "entities": 92,
+      "textures": 12
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/cross_over_ctf/cross_over_ctf.bsp",
+      "name": "cross_over_ctf",
+      "type": "bsp",
+      "bytes": 375276,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 6,
+        "armor": 2,
+        "items": 25,
+        "lights": 12
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 6,
+        "armor": 2,
+        "items": 25,
+        "lights": 12
+      },
+      "bounds": {
+        "minX": -656,
+        "minY": -912,
+        "minZ": -272,
+        "maxX": 656,
+        "maxY": 1552,
+        "maxZ": 400
+      },
+      "faces": 628,
+      "entities": 65,
+      "textures": 15
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/cst_iraq1/cst_iraq1.bsp",
+      "name": "cst_iraq1",
+      "type": "bsp",
+      "bytes": 789388,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 10,
+        "health": 6,
+        "armor": 4,
+        "items": 42,
+        "lights": 18
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 10,
+        "health": 6,
+        "armor": 4,
+        "items": 42,
+        "lights": 18
+      },
+      "bounds": {
+        "minX": -3008,
+        "minY": -72,
+        "minZ": -136,
+        "maxX": 480,
+        "maxY": 1088,
+        "maxZ": 352
+      },
+      "faces": 2178,
+      "entities": 84,
+      "textures": 33
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/ctf1/ctf1.bsp",
+      "name": "ctf1",
+      "type": "bsp",
+      "bytes": 240036,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 19,
+        "health": 8,
+        "armor": 0,
+        "items": 45,
+        "lights": 14
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 19,
+        "health": 8,
+        "armor": 0,
+        "items": 45,
+        "lights": 14
+      },
+      "bounds": {
+        "minX": -1478,
+        "minY": -390,
+        "minZ": -267,
+        "maxX": 646,
+        "maxY": 262,
+        "maxZ": 262
+      },
+      "faces": 560,
+      "entities": 76,
+      "textures": 6
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/deathalley2016/deathalley2016.bsp",
+      "name": "deathalley2016",
+      "type": "bsp",
+      "bytes": 524068,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 4,
+        "health": 8,
+        "armor": 4,
+        "items": 55,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 4,
+        "health": 8,
+        "armor": 4,
+        "items": 55,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1672,
+        "minY": -520,
+        "minZ": -168,
+        "maxX": 1672,
+        "maxY": 520,
+        "maxZ": 104
+      },
+      "faces": 1373,
+      "entities": 125,
+      "textures": 25
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/depot/depot.bsp",
+      "name": "depot",
+      "type": "bsp",
+      "bytes": 1624196,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 3,
+        "weapons": 12,
+        "ammo": 14,
+        "health": 4,
+        "armor": 2,
+        "items": 42,
+        "lights": 20
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 3,
+        "weapons": 12,
+        "ammo": 14,
+        "health": 4,
+        "armor": 2,
+        "items": 42,
+        "lights": 20
+      },
+      "bounds": {
+        "minX": -1152,
+        "minY": -1152,
+        "minZ": -16,
+        "maxX": 1152,
+        "maxY": 1152,
+        "maxZ": 720
+      },
+      "faces": 2125,
+      "entities": 115,
+      "textures": 26
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/dl_trainingcampctf/dl_trainingcampctf.bsp",
+      "name": "dl_trainingcampctf",
+      "type": "bsp",
+      "bytes": 574264,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 6,
+        "ammo": 0,
+        "health": 3,
+        "armor": 2,
+        "items": 16,
+        "lights": 4
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 6,
+        "ammo": 0,
+        "health": 3,
+        "armor": 2,
+        "items": 16,
+        "lights": 4
+      },
+      "bounds": {
+        "minX": -872,
+        "minY": -576,
+        "minZ": -80,
+        "maxX": 1632,
+        "maxY": 568,
+        "maxZ": 360
+      },
+      "faces": 1516,
+      "entities": 67,
+      "textures": 18
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/exctf1/exctf1.bsp",
+      "name": "exctf1",
+      "type": "bsp",
+      "bytes": 270528,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 13,
+        "ammo": 0,
+        "health": 6,
+        "armor": 3,
+        "items": 32,
+        "lights": 13
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 13,
+        "ammo": 0,
+        "health": 6,
+        "armor": 3,
+        "items": 32,
+        "lights": 13
+      },
+      "bounds": {
+        "minX": -952,
+        "minY": -208,
+        "minZ": -112,
+        "maxX": 1000,
+        "maxY": 768,
+        "maxZ": 256
+      },
+      "faces": 876,
+      "entities": 62,
+      "textures": 18
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/gotcha-2007/gotcha!2007.bsp",
+      "name": "gotcha!2007",
+      "type": "bsp",
+      "bytes": 673428,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 14,
+        "ammo": 0,
+        "health": 2,
+        "armor": 4,
+        "items": 35,
+        "lights": 1
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 14,
+        "ammo": 0,
+        "health": 2,
+        "armor": 4,
+        "items": 35,
+        "lights": 1
+      },
+      "bounds": {
+        "minX": -528,
+        "minY": -1016,
+        "minZ": -116,
+        "maxX": 528,
+        "maxY": 1016,
+        "maxZ": 376
+      },
+      "faces": 1553,
+      "entities": 82,
+      "textures": 36
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/hard_target/hard_target.bsp",
+      "name": "hard_target",
+      "type": "bsp",
+      "bytes": 145772,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 0,
+        "armor": 0,
+        "items": 18,
+        "lights": 3
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 0,
+        "armor": 0,
+        "items": 18,
+        "lights": 3
+      },
+      "bounds": {
+        "minX": -1008,
+        "minY": -368,
+        "minZ": -184,
+        "maxX": 1008,
+        "maxY": 368,
+        "maxZ": 192
+      },
+      "faces": 284,
+      "entities": 53,
+      "textures": 18
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/havok/havok.bsp",
+      "name": "havok",
+      "type": "bsp",
+      "bytes": 514948,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 0,
+        "health": 5,
+        "armor": 6,
+        "items": 41,
+        "lights": 11
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 0,
+        "health": 5,
+        "armor": 6,
+        "items": 41,
+        "lights": 11
+      },
+      "bounds": {
+        "minX": -1128,
+        "minY": -632,
+        "minZ": -368,
+        "maxX": 1128,
+        "maxY": 624,
+        "maxZ": 712
+      },
+      "faces": 1540,
+      "entities": 70,
+      "textures": 6
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/hcbunkerctf/hcbunkerctf.bsp",
+      "name": "hcbunkerctf",
+      "type": "bsp",
+      "bytes": 163828,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 4,
+        "health": 4,
+        "armor": 2,
+        "items": 34,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 4,
+        "health": 4,
+        "armor": 2,
+        "items": 34,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -800,
+        "minY": -656,
+        "minZ": -112,
+        "maxX": 800,
+        "maxY": 656,
+        "maxZ": 112
+      },
+      "faces": 356,
+      "entities": 86,
+      "textures": 8
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/husoctf1/husoctf1.bsp",
+      "name": "husoctf1",
+      "type": "bsp",
+      "bytes": 359840,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 8,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 7,
+        "health": 5,
+        "armor": 3,
+        "items": 37,
+        "lights": 41
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 8,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 7,
+        "health": 5,
+        "armor": 3,
+        "items": 37,
+        "lights": 41
+      },
+      "bounds": {
+        "minX": -1012,
+        "minY": -600,
+        "minZ": -112,
+        "maxX": 952,
+        "maxY": 625,
+        "maxZ": 272
+      },
+      "faces": 889,
+      "entities": 101,
+      "textures": 14
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/iraq_small/iraq_small.bsp",
+      "name": "iraq_small",
+      "type": "bsp",
+      "bytes": 557384,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 9,
+        "ammo": 12,
+        "health": 7,
+        "armor": 5,
+        "items": 44,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 9,
+        "ammo": 12,
+        "health": 7,
+        "armor": 5,
+        "items": 44,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -288,
+        "minY": -208,
+        "minZ": -112,
+        "maxX": 608,
+        "maxY": 2584,
+        "maxZ": 327
+      },
+      "faces": 1427,
+      "entities": 81,
+      "textures": 29
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/lostway_v2/lostway_v2.bsp",
+      "name": "lostway_v2",
+      "type": "bsp",
+      "bytes": 474344,
+      "counts": {
+        "flags": 2,
+        "bases": 4,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 10,
+        "health": 20,
+        "armor": 4,
+        "items": 62,
+        "lights": 24
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 2,
+          "team2": 2,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 10,
+        "health": 20,
+        "armor": 4,
+        "items": 62,
+        "lights": 24
+      },
+      "bounds": {
+        "minX": -1296,
+        "minY": -592,
+        "minZ": -176,
+        "maxX": 272,
+        "maxY": 208,
+        "maxZ": 560
+      },
+      "faces": 846,
+      "entities": 119,
+      "textures": 18
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/nyc4ctf_2016/nyc4ctf_2016.bsp",
+      "name": "nyc4ctf_2016",
+      "type": "bsp",
+      "bytes": 1157924,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 0,
+        "health": 6,
+        "armor": 8,
+        "items": 40,
+        "lights": 14
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 0,
+        "health": 6,
+        "armor": 8,
+        "items": 40,
+        "lights": 14
+      },
+      "bounds": {
+        "minX": -1184,
+        "minY": -704,
+        "minZ": -208,
+        "maxX": 1184,
+        "maxY": 704,
+        "maxZ": 192
+      },
+      "faces": 3643,
+      "entities": 99,
+      "textures": 53
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/outdoors/outdoors.bsp",
+      "name": "outdoors",
+      "type": "bsp",
+      "bytes": 1008032,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 5,
+        "armor": 7,
+        "items": 34,
+        "lights": 38
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 5,
+        "armor": 7,
+        "items": 34,
+        "lights": 38
+      },
+      "bounds": {
+        "minX": -1248,
+        "minY": -528,
+        "minZ": -400,
+        "maxX": 912,
+        "maxY": 528,
+        "maxZ": 400
+      },
+      "faces": 2453,
+      "entities": 120,
+      "textures": 19
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/sewerctf1/sewerctf1.bsp",
+      "name": "sewerctf1",
+      "type": "bsp",
+      "bytes": 320992,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 4,
+        "health": 4,
+        "armor": 3,
+        "items": 27,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 4,
+        "health": 4,
+        "armor": 3,
+        "items": 27,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -896,
+        "minY": -240,
+        "minZ": -112,
+        "maxX": 416,
+        "maxY": 2016,
+        "maxZ": 224
+      },
+      "faces": 933,
+      "entities": 68,
+      "textures": 8
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/simplectf2/simplectf2.bsp",
+      "name": "simplectf2",
+      "type": "bsp",
+      "bytes": 126088,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 9,
+        "ammo": 0,
+        "health": 2,
+        "armor": 3,
+        "items": 42,
+        "lights": 29
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 9,
+        "ammo": 0,
+        "health": 2,
+        "armor": 3,
+        "items": 42,
+        "lights": 29
+      },
+      "bounds": {
+        "minX": -496,
+        "minY": -432,
+        "minZ": -112,
+        "maxX": 2176,
+        "maxY": 432,
+        "maxZ": 112
+      },
+      "faces": 262,
+      "entities": 81,
+      "textures": 10
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/sof_bloodstrike1/sof_bloodstrike1.bsp",
+      "name": "sof_bloodstrike1",
+      "type": "bsp",
+      "bytes": 148624,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 4,
+        "health": 6,
+        "armor": 4,
+        "items": 34,
+        "lights": 12
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 4,
+        "health": 6,
+        "armor": 4,
+        "items": 34,
+        "lights": 12
+      },
+      "bounds": {
+        "minX": -784,
+        "minY": -464,
+        "minZ": -112,
+        "maxX": 624,
+        "maxY": 496,
+        "maxZ": 112
+      },
+      "faces": 459,
+      "entities": 70,
+      "textures": 9
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/sthctf1/sthctf1.bsp",
+      "name": "sthctf1",
+      "type": "bsp",
+      "bytes": 847188,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 4,
+        "ammo": 0,
+        "health": 4,
+        "armor": 6,
+        "items": 19,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 4,
+        "ammo": 0,
+        "health": 4,
+        "armor": 6,
+        "items": 19,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -1032,
+        "minY": -776,
+        "minZ": -344,
+        "maxX": 1032,
+        "maxY": 776,
+        "maxZ": 128
+      },
+      "faces": 2059,
+      "entities": 44,
+      "textures": 25
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/training_grounds/training_grounds.bsp",
+      "name": "training_grounds",
+      "type": "bsp",
+      "bytes": 219728,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 0,
+        "armor": 4,
+        "items": 14,
+        "lights": 6
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 0,
+        "armor": 4,
+        "items": 14,
+        "lights": 6
+      },
+      "bounds": {
+        "minX": -560,
+        "minY": -432,
+        "minZ": -208,
+        "maxX": 944,
+        "maxY": 1712,
+        "maxZ": 240
+      },
+      "faces": 417,
+      "entities": 60,
+      "textures": 18
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/unwelcome-dawn/unwelcome-dawn.bsp",
+      "name": "unwelcome-dawn",
+      "type": "bsp",
+      "bytes": 2169548,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 11,
+        "armor": 5,
+        "items": 64,
+        "lights": 44
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 11,
+        "armor": 5,
+        "items": 64,
+        "lights": 44
+      },
+      "bounds": {
+        "minX": -752,
+        "minY": -3136,
+        "minZ": -557.7999877929688,
+        "maxX": 744,
+        "maxY": 424,
+        "maxZ": 488
+      },
+      "faces": 4346,
+      "entities": 133,
+      "textures": 50
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/valleyctf/valleyctf.bsp",
+      "name": "valleyctf",
+      "type": "bsp",
+      "bytes": 234096,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 5,
+        "dmSpawns": 7,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 4,
+        "armor": 1,
+        "items": 19,
+        "lights": 7
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 5,
+        "dmSpawns": 7,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 4,
+        "armor": 1,
+        "items": 19,
+        "lights": 7
+      },
+      "bounds": {
+        "minX": -831,
+        "minY": -540,
+        "minZ": -208,
+        "maxX": 1092,
+        "maxY": 436,
+        "maxZ": 368
+      },
+      "faces": 583,
+      "entities": 46,
+      "textures": 16
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/velvets_havoc/velvets_havoc.bsp",
+      "name": "velvets_havoc",
+      "type": "bsp",
+      "bytes": 339652,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 1,
+        "armor": 6,
+        "items": 33,
+        "lights": 18
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 1,
+        "armor": 6,
+        "items": 33,
+        "lights": 18
+      },
+      "bounds": {
+        "minX": -768,
+        "minY": -556,
+        "minZ": -356,
+        "maxX": 768,
+        "maxY": 556,
+        "maxZ": 324
+      },
+      "faces": 1261,
+      "entities": 82,
+      "textures": 21
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/velvets_stadium/velvets_stadium.bsp",
+      "name": "velvets_stadium",
+      "type": "bsp",
+      "bytes": 342740,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 0,
+        "armor": 4,
+        "items": 15,
+        "lights": 1
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 0,
+        "armor": 4,
+        "items": 15,
+        "lights": 1
+      },
+      "bounds": {
+        "minX": -1040,
+        "minY": -784,
+        "minZ": -392,
+        "maxX": 1040,
+        "maxY": 784,
+        "maxZ": 400
+      },
+      "faces": 368,
+      "entities": 46,
+      "textures": 13
+    },
+    {
+      "category": "tiny",
+      "path": "examples/tiny/zodiacs_reloaded/zodiacs_reloaded.bsp",
+      "name": "zodiacs_reloaded",
+      "type": "bsp",
+      "bytes": 564548,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 3,
+        "armor": 5,
+        "items": 39,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 3,
+        "armor": 5,
+        "items": 39,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -1568,
+        "minY": -784,
+        "minZ": -112,
+        "maxX": 1504,
+        "maxY": 816,
+        "maxZ": 112
+      },
+      "faces": 972,
+      "entities": 125,
+      "textures": 36
+    },
+    {
+      "category": "small",
+      "path": "examples/small/r-b-barn_storm/[r&b]barn_storm.bsp",
+      "name": "[r&b]barn_storm",
+      "type": "bsp",
+      "bytes": 2501088,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 4,
+        "armor": 4,
+        "items": 31,
+        "lights": 4
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 4,
+        "armor": 4,
+        "items": 31,
+        "lights": 4
+      },
+      "bounds": {
+        "minX": -1544,
+        "minY": -768,
+        "minZ": -408,
+        "maxX": 1592,
+        "maxY": 784,
+        "maxZ": 880
+      },
+      "faces": 6741,
+      "entities": 110,
+      "textures": 24
+    },
+    {
+      "category": "small",
+      "path": "examples/small/rdam-_quake_xldm6_x/[rdam]_quake_xldm6_x.bsp",
+      "name": "[rdam]_quake_xldm6_x",
+      "type": "bsp",
+      "bytes": 1392168,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 13,
+        "armor": 4,
+        "items": 44,
+        "lights": 24
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 13,
+        "armor": 4,
+        "items": 44,
+        "lights": 24
+      },
+      "bounds": {
+        "minX": -1608,
+        "minY": -968,
+        "minZ": -832,
+        "maxX": 1160,
+        "maxY": 455,
+        "maxZ": 456
+      },
+      "faces": 4191,
+      "entities": 118,
+      "textures": 32
+    },
+    {
+      "category": "small",
+      "path": "examples/small/abc-rock-fin/=abc=rock(fin).bsp",
+      "name": "=abc=rock(fin)",
+      "type": "bsp",
+      "bytes": 486480,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 4,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 11,
+        "ammo": 7,
+        "health": 4,
+        "armor": 2,
+        "items": 36,
+        "lights": 11
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 4,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 11,
+        "ammo": 7,
+        "health": 4,
+        "armor": 2,
+        "items": 36,
+        "lights": 11
+      },
+      "bounds": {
+        "minX": -1640,
+        "minY": -456,
+        "minZ": -360,
+        "maxX": 2376,
+        "maxY": 2696,
+        "maxZ": 424
+      },
+      "faces": 1894,
+      "entities": 69,
+      "textures": 13
+    },
+    {
+      "category": "small",
+      "path": "examples/small/aztec2/aztec2.bsp",
+      "name": "aztec2",
+      "type": "bsp",
+      "bytes": 1211088,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 14,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 18,
+        "ammo": 20,
+        "health": 5,
+        "armor": 3,
+        "items": 67,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 14,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 18,
+        "ammo": 20,
+        "health": 5,
+        "armor": 3,
+        "items": 67,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1728,
+        "minY": -1136,
+        "minZ": -96,
+        "maxX": 1728,
+        "maxY": 1184,
+        "maxZ": 528
+      },
+      "faces": 3086,
+      "entities": 106,
+      "textures": 28
+    },
+    {
+      "category": "small",
+      "path": "examples/small/basement1/basement1.bsp",
+      "name": "basement1",
+      "type": "bsp",
+      "bytes": 477064,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 8,
+        "health": 6,
+        "armor": 4,
+        "items": 40,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 8,
+        "health": 6,
+        "armor": 4,
+        "items": 40,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -272,
+        "minY": -208,
+        "minZ": -112,
+        "maxX": 2816,
+        "maxY": 2144,
+        "maxZ": 112
+      },
+      "faces": 1079,
+      "entities": 114,
+      "textures": 9
+    },
+    {
+      "category": "small",
+      "path": "examples/small/brctf1/brctf1.bsp",
+      "name": "brctf1",
+      "type": "bsp",
+      "bytes": 1352184,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 0,
+        "health": 8,
+        "armor": 5,
+        "items": 61,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 0,
+        "health": 8,
+        "armor": 5,
+        "items": 61,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1040,
+        "minY": -2064,
+        "minZ": -16,
+        "maxX": 1040,
+        "maxY": 2064,
+        "maxZ": 720
+      },
+      "faces": 4750,
+      "entities": 112,
+      "textures": 25
+    },
+    {
+      "category": "small",
+      "path": "examples/small/chaos_alley/chaos_alley.bsp",
+      "name": "chaos_alley",
+      "type": "bsp",
+      "bytes": 1689916,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 6,
+        "armor": 4,
+        "items": 42,
+        "lights": 96
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 6,
+        "armor": 4,
+        "items": 42,
+        "lights": 96
+      },
+      "bounds": {
+        "minX": -1040,
+        "minY": -784,
+        "minZ": -384,
+        "maxX": 1040,
+        "maxY": 784,
+        "maxZ": 400
+      },
+      "faces": 6320,
+      "entities": 203,
+      "textures": 58
+    },
+    {
+      "category": "small",
+      "path": "examples/small/chaos_castlerun22/chaos_castlerun22.bsp",
+      "name": "chaos_castlerun22",
+      "type": "bsp",
+      "bytes": 3160736,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 5,
+        "armor": 2,
+        "items": 37,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 5,
+        "armor": 2,
+        "items": 37,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -2196,
+        "minY": -1296,
+        "minZ": -620,
+        "maxX": 2196,
+        "maxY": 1296,
+        "maxZ": 1132
+      },
+      "faces": 10884,
+      "entities": 96,
+      "textures": 49
+    },
+    {
+      "category": "small",
+      "path": "examples/small/cityriotv2/cityriotv2.bsp",
+      "name": "cityriotv2",
+      "type": "bsp",
+      "bytes": 1414360,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 18,
+        "health": 8,
+        "armor": 5,
+        "items": 70,
+        "lights": 63
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 18,
+        "health": 8,
+        "armor": 5,
+        "items": 70,
+        "lights": 63
+      },
+      "bounds": {
+        "minX": -80,
+        "minY": -1672,
+        "minZ": -160,
+        "maxX": 1824,
+        "maxY": 512,
+        "maxZ": 464
+      },
+      "faces": 4659,
+      "entities": 166,
+      "textures": 98
+    },
+    {
+      "category": "small",
+      "path": "examples/small/cst_roof1/cst_roof1.bsp",
+      "name": "cst_roof1",
+      "type": "bsp",
+      "bytes": 1059836,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 10,
+        "health": 8,
+        "armor": 5,
+        "items": 42,
+        "lights": 3
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 10,
+        "health": 8,
+        "armor": 5,
+        "items": 42,
+        "lights": 3
+      },
+      "bounds": {
+        "minX": -752,
+        "minY": -536,
+        "minZ": -568,
+        "maxX": 816,
+        "maxY": 3336,
+        "maxZ": 336
+      },
+      "faces": 2441,
+      "entities": 71,
+      "textures": 36
+    },
+    {
+      "category": "small",
+      "path": "examples/small/ctf3/ctf3.bsp",
+      "name": "ctf3",
+      "type": "bsp",
+      "bytes": 584636,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 16,
+        "health": 4,
+        "armor": 0,
+        "items": 42,
+        "lights": 3
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 16,
+        "health": 4,
+        "armor": 0,
+        "items": 42,
+        "lights": 3
+      },
+      "bounds": {
+        "minX": -1480,
+        "minY": -584,
+        "minZ": -76,
+        "maxX": 2312,
+        "maxY": 202,
+        "maxZ": 584
+      },
+      "faces": 956,
+      "entities": 99,
+      "textures": 8
+    },
+    {
+      "category": "small",
+      "path": "examples/small/cubic_kod_ctf_x/cubic_kod_ctf_x.bsp",
+      "name": "cubic_kod_ctf_x",
+      "type": "bsp",
+      "bytes": 301476,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 14,
+        "health": 2,
+        "armor": 4,
+        "items": 40,
+        "lights": 10
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 14,
+        "health": 2,
+        "armor": 4,
+        "items": 40,
+        "lights": 10
+      },
+      "bounds": {
+        "minX": -800,
+        "minY": -1024,
+        "minZ": -128,
+        "maxX": 1128,
+        "maxY": 1008,
+        "maxZ": 752
+      },
+      "faces": 671,
+      "entities": 81,
+      "textures": 9
+    },
+    {
+      "category": "small",
+      "path": "examples/small/deathroom/deathroom.bsp",
+      "name": "deathroom",
+      "type": "bsp",
+      "bytes": 1704500,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 22,
+        "ammo": 14,
+        "health": 4,
+        "armor": 0,
+        "items": 58,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 22,
+        "ammo": 14,
+        "health": 4,
+        "armor": 0,
+        "items": 58,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1296,
+        "minY": -896,
+        "minZ": -304,
+        "maxX": 1296,
+        "maxY": 896,
+        "maxZ": 272
+      },
+      "faces": 4924,
+      "entities": 128,
+      "textures": 51
+    },
+    {
+      "category": "small",
+      "path": "examples/small/dh_dog_bowl/dh_dog_bowl.bsp",
+      "name": "dh_dog_bowl",
+      "type": "bsp",
+      "bytes": 3208520,
+      "counts": {
+        "flags": 2,
+        "bases": 190,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 18,
+        "ammo": 0,
+        "health": 4,
+        "armor": 16,
+        "items": 49,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 95,
+          "team2": 95,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 18,
+        "ammo": 0,
+        "health": 4,
+        "armor": 16,
+        "items": 49,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1136,
+        "minY": -1904,
+        "minZ": -104,
+        "maxX": 1136,
+        "maxY": 1904,
+        "maxZ": 912
+      },
+      "faces": 10612,
+      "entities": 287,
+      "textures": 64
+    },
+    {
+      "category": "small",
+      "path": "examples/small/dh_warehouse/dh_warehouse.bsp",
+      "name": "dh_warehouse",
+      "type": "bsp",
+      "bytes": 612188,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 14,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 10,
+        "armor": 6,
+        "items": 69,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 14,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 16,
+        "ammo": 0,
+        "health": 10,
+        "armor": 6,
+        "items": 69,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1544,
+        "minY": -680,
+        "minZ": -144,
+        "maxX": 1544,
+        "maxY": 680,
+        "maxZ": 544
+      },
+      "faces": 1253,
+      "entities": 116,
+      "textures": 28
+    },
+    {
+      "category": "small",
+      "path": "examples/small/fractf2/fractf2.bsp",
+      "name": "fractf2",
+      "type": "bsp",
+      "bytes": 1295140,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 13,
+        "ammo": 12,
+        "health": 4,
+        "armor": 1,
+        "items": 42,
+        "lights": 5
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 13,
+        "ammo": 12,
+        "health": 4,
+        "armor": 1,
+        "items": 42,
+        "lights": 5
+      },
+      "bounds": {
+        "minX": -704,
+        "minY": -1560,
+        "minZ": -80,
+        "maxX": 2800,
+        "maxY": 3400,
+        "maxZ": 1032
+      },
+      "faces": 4456,
+      "entities": 130,
+      "textures": 77
+    },
+    {
+      "category": "small",
+      "path": "examples/small/gicctf/gicctf.bsp",
+      "name": "gicctf",
+      "type": "bsp",
+      "bytes": 1857380,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 12,
+        "health": 7,
+        "armor": 4,
+        "items": 73,
+        "lights": 18
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 8,
+        "ammo": 12,
+        "health": 7,
+        "armor": 4,
+        "items": 73,
+        "lights": 18
+      },
+      "bounds": {
+        "minX": -2520,
+        "minY": -1176,
+        "minZ": -864,
+        "maxX": 1552,
+        "maxY": 792,
+        "maxZ": -248
+      },
+      "faces": 4918,
+      "entities": 109,
+      "textures": 14
+    },
+    {
+      "category": "small",
+      "path": "examples/small/gotcha2016/gotcha2016.bsp",
+      "name": "gotcha2016",
+      "type": "bsp",
+      "bytes": 816440,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 14,
+        "health": 4,
+        "armor": 6,
+        "items": 63,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 14,
+        "health": 4,
+        "armor": 6,
+        "items": 63,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -656,
+        "minY": -1008,
+        "minZ": -112,
+        "maxX": 656,
+        "maxY": 1008,
+        "maxZ": 208
+      },
+      "faces": 1966,
+      "entities": 98,
+      "textures": 35
+    },
+    {
+      "category": "small",
+      "path": "examples/small/iraq_final/iraq_final.bsp",
+      "name": "iraq_final",
+      "type": "bsp",
+      "bytes": 440516,
+      "counts": {
+        "flags": 2,
+        "bases": 8,
+        "team1Spawns": 6,
+        "team2Spawns": 5,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 12,
+        "health": 8,
+        "armor": 6,
+        "items": 44,
+        "lights": 13
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 4,
+          "team2": 4,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 5,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 12,
+        "health": 8,
+        "armor": 6,
+        "items": 44,
+        "lights": 13
+      },
+      "bounds": {
+        "minX": -2656,
+        "minY": -224,
+        "minZ": -112,
+        "maxX": 288,
+        "maxY": 1056,
+        "maxZ": 816
+      },
+      "faces": 1103,
+      "entities": 79,
+      "textures": 11
+    },
+    {
+      "category": "small",
+      "path": "examples/small/iraq_small2/iraq_small2.bsp",
+      "name": "iraq_small2",
+      "type": "bsp",
+      "bytes": 418384,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 17,
+        "health": 5,
+        "armor": 4,
+        "items": 60,
+        "lights": 6
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 17,
+        "health": 5,
+        "armor": 4,
+        "items": 60,
+        "lights": 6
+      },
+      "bounds": {
+        "minX": 208,
+        "minY": 1968,
+        "minZ": -112,
+        "maxX": 1648,
+        "maxY": 4016,
+        "maxZ": 272
+      },
+      "faces": 1139,
+      "entities": 130,
+      "textures": 15
+    },
+    {
+      "category": "small",
+      "path": "examples/small/irq2014/irq2014.bsp",
+      "name": "irq2014",
+      "type": "bsp",
+      "bytes": 2437700,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 0,
+        "health": 7,
+        "armor": 5,
+        "items": 35,
+        "lights": 49
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 0,
+        "health": 7,
+        "armor": 5,
+        "items": 35,
+        "lights": 49
+      },
+      "bounds": {
+        "minX": -1026,
+        "minY": 579,
+        "minZ": -1,
+        "maxX": 775,
+        "maxY": 3107,
+        "maxZ": 603
+      },
+      "faces": 6394,
+      "entities": 134,
+      "textures": 53
+    },
+    {
+      "category": "small",
+      "path": "examples/small/irqctf_2016/irqctf_2016.bsp",
+      "name": "irqctf_2016",
+      "type": "bsp",
+      "bytes": 1257288,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 8,
+        "health": 2,
+        "armor": 4,
+        "items": 30,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 10,
+        "ammo": 8,
+        "health": 2,
+        "armor": 4,
+        "items": 30,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -912,
+        "minY": -704,
+        "minZ": -16,
+        "maxX": 912,
+        "maxY": 704,
+        "maxZ": 288
+      },
+      "faces": 3296,
+      "entities": 67,
+      "textures": 49
+    },
+    {
+      "category": "small",
+      "path": "examples/small/japan/japan.bsp",
+      "name": "japan",
+      "type": "bsp",
+      "bytes": 2704140,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 13,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 14,
+        "ammo": 15,
+        "health": 4,
+        "armor": 3,
+        "items": 52,
+        "lights": 8
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 13,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 14,
+        "ammo": 15,
+        "health": 4,
+        "armor": 3,
+        "items": 52,
+        "lights": 8
+      },
+      "bounds": {
+        "minX": -16,
+        "minY": -1424,
+        "minZ": -1360,
+        "maxX": 2256,
+        "maxY": 672,
+        "maxZ": 160
+      },
+      "faces": 8756,
+      "entities": 102,
+      "textures": 81
+    },
+    {
+      "category": "small",
+      "path": "examples/small/jpn2014/jpn2014.bsp",
+      "name": "jpn2014",
+      "type": "bsp",
+      "bytes": 702252,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 2,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 6,
+        "health": 4,
+        "armor": 4,
+        "items": 34,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 2,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 6,
+        "health": 4,
+        "armor": 4,
+        "items": 34,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -1035,
+        "minY": -320,
+        "minZ": -176,
+        "maxX": 1040,
+        "maxY": 2256,
+        "maxZ": 224
+      },
+      "faces": 1582,
+      "entities": 104,
+      "textures": 21
+    },
+    {
+      "category": "small",
+      "path": "examples/small/motorpool/motorpool.bsp",
+      "name": "motorpool",
+      "type": "bsp",
+      "bytes": 2319600,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 6,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 17,
+        "ammo": 27,
+        "health": 7,
+        "armor": 4,
+        "items": 84,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 6,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 17,
+        "ammo": 27,
+        "health": 7,
+        "armor": 4,
+        "items": 84,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -448,
+        "minY": -1784,
+        "minZ": -560,
+        "maxX": 3200,
+        "maxY": 1280,
+        "maxZ": 208
+      },
+      "faces": 5932,
+      "entities": 126,
+      "textures": 40
+    },
+    {
+      "category": "small",
+      "path": "examples/small/nbkctf1/nbkctf1.bsp",
+      "name": "nbkctf1",
+      "type": "bsp",
+      "bytes": 2266156,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 10,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 26,
+        "ammo": 24,
+        "health": 14,
+        "armor": 4,
+        "items": 96,
+        "lights": 188
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 10,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 26,
+        "ammo": 24,
+        "health": 14,
+        "armor": 4,
+        "items": 96,
+        "lights": 188
+      },
+      "bounds": {
+        "minX": -3408,
+        "minY": -952,
+        "minZ": -208,
+        "maxX": 592,
+        "maxY": 952,
+        "maxZ": 656
+      },
+      "faces": 4011,
+      "entities": 448,
+      "textures": 27
+    },
+    {
+      "category": "small",
+      "path": "examples/small/ra_ctfdm/ra_ctfdm.bsp",
+      "name": "ra_ctfdm",
+      "type": "bsp",
+      "bytes": 625456,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 10,
+        "health": 6,
+        "armor": 2,
+        "items": 39,
+        "lights": 22
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 10,
+        "health": 6,
+        "armor": 2,
+        "items": 39,
+        "lights": 22
+      },
+      "bounds": {
+        "minX": -784,
+        "minY": -1552,
+        "minZ": -16,
+        "maxX": 784,
+        "maxY": 1552,
+        "maxZ": 1232
+      },
+      "faces": 1363,
+      "entities": 130,
+      "textures": 19
+    },
+    {
+      "category": "small",
+      "path": "examples/small/rustctf1/rustctf1.bsp",
+      "name": "rustctf1",
+      "type": "bsp",
+      "bytes": 2079232,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 10,
+        "starts": 0,
+        "intermissions": 2,
+        "weapons": 20,
+        "ammo": 16,
+        "health": 8,
+        "armor": 6,
+        "items": 78,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 10,
+        "starts": 0,
+        "intermissions": 2,
+        "weapons": 20,
+        "ammo": 16,
+        "health": 8,
+        "armor": 6,
+        "items": 78,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1040,
+        "minY": -2832,
+        "minZ": -1232,
+        "maxX": 2064,
+        "maxY": 3856,
+        "maxZ": 656
+      },
+      "faces": 5167,
+      "entities": 139,
+      "textures": 44
+    },
+    {
+      "category": "small",
+      "path": "examples/small/saiyanswarehouse-final/saiyanswarehouse(final).bsp",
+      "name": "saiyanswarehouse(final)",
+      "type": "bsp",
+      "bytes": 123800,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 19,
+        "ammo": 0,
+        "health": 13,
+        "armor": 7,
+        "items": 74,
+        "lights": 15
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 19,
+        "ammo": 0,
+        "health": 13,
+        "armor": 7,
+        "items": 74,
+        "lights": 15
+      },
+      "bounds": {
+        "minX": -1544,
+        "minY": -624,
+        "minZ": -8,
+        "maxX": 1552,
+        "maxY": 744,
+        "maxZ": 432
+      },
+      "faces": 590,
+      "entities": 103,
+      "textures": 7
+    },
+    {
+      "category": "small",
+      "path": "examples/small/sibctf2/sibctf2.bsp",
+      "name": "sibctf2",
+      "type": "bsp",
+      "bytes": 2041364,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 9,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 22,
+        "health": 11,
+        "armor": 5,
+        "items": 78,
+        "lights": 52
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 9,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 22,
+        "health": 11,
+        "armor": 5,
+        "items": 78,
+        "lights": 52
+      },
+      "bounds": {
+        "minX": -656,
+        "minY": -2704,
+        "minZ": -216,
+        "maxX": 656,
+        "maxY": 1040,
+        "maxZ": 528
+      },
+      "faces": 3028,
+      "entities": 348,
+      "textures": 61
+    },
+    {
+      "category": "small",
+      "path": "examples/small/siberia_small/siberia_small.bsp",
+      "name": "siberia_small",
+      "type": "bsp",
+      "bytes": 464828,
+      "counts": {
+        "flags": 2,
+        "bases": 8,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 17,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 19,
+        "health": 8,
+        "armor": 5,
+        "items": 62,
+        "lights": 37
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 4,
+          "team2": 4,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 17,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 16,
+        "ammo": 19,
+        "health": 8,
+        "armor": 5,
+        "items": 62,
+        "lights": 37
+      },
+      "bounds": {
+        "minX": -434,
+        "minY": -256,
+        "minZ": -272,
+        "maxX": 3344,
+        "maxY": 448,
+        "maxZ": 368
+      },
+      "faces": 1369,
+      "entities": 144,
+      "textures": 31
+    },
+    {
+      "category": "small",
+      "path": "examples/small/snqpctf3/snqpctf3.bsp",
+      "name": "snqpctf3",
+      "type": "bsp",
+      "bytes": 2071460,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 6,
+        "armor": 3,
+        "items": 37,
+        "lights": 25
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 6,
+        "armor": 3,
+        "items": 37,
+        "lights": 25
+      },
+      "bounds": {
+        "minX": -128,
+        "minY": -2800,
+        "minZ": -72,
+        "maxX": 1400,
+        "maxY": 1536,
+        "maxZ": 624
+      },
+      "faces": 5049,
+      "entities": 91,
+      "textures": 23
+    },
+    {
+      "category": "small",
+      "path": "examples/small/snqpctf4/snqpctf4.bsp",
+      "name": "snqpctf4",
+      "type": "bsp",
+      "bytes": 1552576,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 12,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 0,
+        "health": 14,
+        "armor": 6,
+        "items": 70,
+        "lights": 38
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 12,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 0,
+        "health": 14,
+        "armor": 6,
+        "items": 70,
+        "lights": 38
+      },
+      "bounds": {
+        "minX": -316,
+        "minY": -496,
+        "minZ": -8,
+        "maxX": 2428,
+        "maxY": 2282,
+        "maxZ": 528
+      },
+      "faces": 4161,
+      "entities": 186,
+      "textures": 75
+    },
+    {
+      "category": "small",
+      "path": "examples/small/stadium1/stadium1.bsp",
+      "name": "stadium1",
+      "type": "bsp",
+      "bytes": 1395572,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 6,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 11,
+        "ammo": 16,
+        "health": 10,
+        "armor": 3,
+        "items": 86,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 6,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 11,
+        "ammo": 16,
+        "health": 10,
+        "armor": 3,
+        "items": 86,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -392,
+        "minY": -584,
+        "minZ": -16,
+        "maxX": 2184,
+        "maxY": 2312,
+        "maxZ": 768
+      },
+      "faces": 3545,
+      "entities": 115,
+      "textures": 53
+    },
+    {
+      "category": "small",
+      "path": "examples/small/storage_beta/storage_beta.bsp",
+      "name": "storage_beta",
+      "type": "bsp",
+      "bytes": 1520828,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 14,
+        "health": 8,
+        "armor": 4,
+        "items": 64,
+        "lights": 34
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 14,
+        "health": 8,
+        "armor": 4,
+        "items": 64,
+        "lights": 34
+      },
+      "bounds": {
+        "minX": -1896,
+        "minY": -1736,
+        "minZ": -104,
+        "maxX": 2664,
+        "maxY": 104,
+        "maxZ": 560
+      },
+      "faces": 3055,
+      "entities": 155,
+      "textures": 31
+    },
+    {
+      "category": "small",
+      "path": "examples/small/subwayctf1/subwayctf1.bsp",
+      "name": "subwayctf1",
+      "type": "bsp",
+      "bytes": 798096,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 8,
+        "health": 5,
+        "armor": 4,
+        "items": 31,
+        "lights": 30
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 5,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 8,
+        "health": 5,
+        "armor": 4,
+        "items": 31,
+        "lights": 30
+      },
+      "bounds": {
+        "minX": -672,
+        "minY": -1024,
+        "minZ": -112,
+        "maxX": 288,
+        "maxY": 2808,
+        "maxZ": 416
+      },
+      "faces": 2047,
+      "entities": 139,
+      "textures": 72
+    },
+    {
+      "category": "small",
+      "path": "examples/small/the_ramp/the_ramp.bsp",
+      "name": "the_ramp",
+      "type": "bsp",
+      "bytes": 320648,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 6,
+        "armor": 7,
+        "items": 46,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 10,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 12,
+        "ammo": 0,
+        "health": 6,
+        "armor": 7,
+        "items": 46,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -1632,
+        "minY": -528,
+        "minZ": -208,
+        "maxX": 1296,
+        "maxY": 528,
+        "maxZ": 224
+      },
+      "faces": 662,
+      "entities": 87,
+      "textures": 19
+    },
+    {
+      "category": "small",
+      "path": "examples/small/us-warehouse/us-warehouse.bsp",
+      "name": "us-warehouse",
+      "type": "bsp",
+      "bytes": 870716,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 12,
+        "team2Spawns": 10,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 0,
+        "health": 9,
+        "armor": 12,
+        "items": 56,
+        "lights": 5
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 12,
+        "team2Spawns": 10,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 0,
+        "health": 9,
+        "armor": 12,
+        "items": 56,
+        "lights": 5
+      },
+      "bounds": {
+        "minX": -217,
+        "minY": -1032,
+        "minZ": -125,
+        "maxX": 2057,
+        "maxY": 328,
+        "maxZ": 525
+      },
+      "faces": 1880,
+      "entities": 92,
+      "textures": 31
+    },
+    {
+      "category": "small",
+      "path": "examples/small/westwood_x/westwood_x.bsp",
+      "name": "westwood_x",
+      "type": "bsp",
+      "bytes": 3482812,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 22,
+        "starts": 1,
+        "intermissions": 3,
+        "weapons": 24,
+        "ammo": 16,
+        "health": 10,
+        "armor": 4,
+        "items": 86,
+        "lights": 31
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 22,
+        "starts": 1,
+        "intermissions": 3,
+        "weapons": 24,
+        "ammo": 16,
+        "health": 10,
+        "armor": 4,
+        "items": 86,
+        "lights": 31
+      },
+      "bounds": {
+        "minX": -400,
+        "minY": -912,
+        "minZ": -144,
+        "maxX": 2704,
+        "maxY": 1936,
+        "maxZ": 368
+      },
+      "faces": 8119,
+      "entities": 309,
+      "textures": 82
+    },
+    {
+      "category": "small",
+      "path": "examples/small/wizardzbeta/wizardzbeta.bsp",
+      "name": "wizardzbeta",
+      "type": "bsp",
+      "bytes": 3721596,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 20,
+        "ammo": 16,
+        "health": 10,
+        "armor": 4,
+        "items": 84,
+        "lights": 27
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 8,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 20,
+        "ammo": 16,
+        "health": 10,
+        "armor": 4,
+        "items": 84,
+        "lights": 27
+      },
+      "bounds": {
+        "minX": -16,
+        "minY": -16,
+        "minZ": -328,
+        "maxX": 4104,
+        "maxY": 4104,
+        "maxZ": 1040
+      },
+      "faces": 9313,
+      "entities": 192,
+      "textures": 48
+    },
+    {
+      "category": "small",
+      "path": "examples/small/wretchedsibstore/wretchedsibstore.bsp",
+      "name": "wretchedsibstore",
+      "type": "bsp",
+      "bytes": 1169864,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 0,
+        "health": 15,
+        "armor": 6,
+        "items": 59,
+        "lights": 21
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 0,
+        "health": 15,
+        "armor": 6,
+        "items": 59,
+        "lights": 21
+      },
+      "bounds": {
+        "minX": -1544,
+        "minY": -520,
+        "minZ": -112,
+        "maxX": 1544,
+        "maxY": 520,
+        "maxZ": 560
+      },
+      "faces": 2770,
+      "entities": 123,
+      "textures": 33
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/buddys-ctf-1/buddys-ctf-1.bsp",
+      "name": "buddys-ctf-1",
+      "type": "bsp",
+      "bytes": 548060,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 6,
+        "armor": 4,
+        "items": 32,
+        "lights": 19
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 1,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 8,
+        "ammo": 0,
+        "health": 6,
+        "armor": 4,
+        "items": 32,
+        "lights": 19
+      },
+      "bounds": {
+        "minX": -1648,
+        "minY": -608,
+        "minZ": -112,
+        "maxX": 1648,
+        "maxY": 608,
+        "maxZ": 368
+      },
+      "faces": 1448,
+      "entities": 62,
+      "textures": 26
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/clanxctf2/clanxctf2.bsp",
+      "name": "clanxctf2",
+      "type": "bsp",
+      "bytes": 3520988,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 5,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 0,
+        "health": 9,
+        "armor": 5,
+        "items": 56,
+        "lights": 9
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 5,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 0,
+        "health": 9,
+        "armor": 5,
+        "items": 56,
+        "lights": 9
+      },
+      "bounds": {
+        "minX": -1080,
+        "minY": -124,
+        "minZ": -119,
+        "maxX": 536,
+        "maxY": 3741,
+        "maxZ": 326
+      },
+      "faces": 7926,
+      "entities": 149,
+      "textures": 88
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/containeryard/containeryard.bsp",
+      "name": "containeryard",
+      "type": "bsp",
+      "bytes": 3812976,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 5,
+        "weapons": 26,
+        "ammo": 32,
+        "health": 12,
+        "armor": 6,
+        "items": 112,
+        "lights": 28
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 5,
+        "weapons": 26,
+        "ammo": 32,
+        "health": 12,
+        "armor": 6,
+        "items": 112,
+        "lights": 28
+      },
+      "bounds": {
+        "minX": -1632,
+        "minY": -1600,
+        "minZ": -16,
+        "maxX": 1184,
+        "maxY": 1696,
+        "maxZ": 720
+      },
+      "faces": 4313,
+      "entities": 216,
+      "textures": 28
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/ctfharbour/ctfharbour.bsp",
+      "name": "ctfharbour",
+      "type": "bsp",
+      "bytes": 1759476,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 9,
+        "dmSpawns": 5,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 22,
+        "ammo": 24,
+        "health": 20,
+        "armor": 3,
+        "items": 98,
+        "lights": 76
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 9,
+        "dmSpawns": 5,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 22,
+        "ammo": 24,
+        "health": 20,
+        "armor": 3,
+        "items": 98,
+        "lights": 76
+      },
+      "bounds": {
+        "minX": -8,
+        "minY": -8,
+        "minZ": -200,
+        "maxX": 2056,
+        "maxY": 4104,
+        "maxZ": 688
+      },
+      "faces": 5518,
+      "entities": 253,
+      "textures": 121
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/deadtowers1b/deadtowers1b.bsp",
+      "name": "deadtowers1b",
+      "type": "bsp",
+      "bytes": 2369796,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 24,
+        "ammo": 52,
+        "health": 18,
+        "armor": 5,
+        "items": 172,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 24,
+        "ammo": 52,
+        "health": 18,
+        "armor": 5,
+        "items": 172,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -336,
+        "minY": -1264,
+        "minZ": -648,
+        "maxX": 1616,
+        "maxY": 1264,
+        "maxZ": 1168
+      },
+      "faces": 7447,
+      "entities": 282,
+      "textures": 17
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/dirq5/dirq5.bsp",
+      "name": "dirq5",
+      "type": "bsp",
+      "bytes": 1431688,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 17,
+        "ammo": 17,
+        "health": 4,
+        "armor": 3,
+        "items": 57,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 17,
+        "ammo": 17,
+        "health": 4,
+        "armor": 3,
+        "items": 57,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -8,
+        "minY": -1032,
+        "minZ": -12,
+        "maxX": 1032,
+        "maxY": 2056,
+        "maxZ": 468
+      },
+      "faces": 3340,
+      "entities": 93,
+      "textures": 60
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/dust2001/dust2001.bsp",
+      "name": "dust2001",
+      "type": "bsp",
+      "bytes": 1918144,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 22,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 25,
+        "ammo": 19,
+        "health": 6,
+        "armor": 5,
+        "items": 80,
+        "lights": 20
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 22,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 25,
+        "ammo": 19,
+        "health": 6,
+        "armor": 5,
+        "items": 80,
+        "lights": 20
+      },
+      "bounds": {
+        "minX": -2832,
+        "minY": -2064,
+        "minZ": -208,
+        "maxX": 2656,
+        "maxY": 3984,
+        "maxZ": 432
+      },
+      "faces": 5190,
+      "entities": 240,
+      "textures": 28
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/dust2002/dust2002.bsp",
+      "name": "dust2002",
+      "type": "bsp",
+      "bytes": 2041640,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 15,
+        "health": 7,
+        "armor": 3,
+        "items": 83,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 15,
+        "health": 7,
+        "armor": 3,
+        "items": 83,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -2592,
+        "minY": -1168,
+        "minZ": -232,
+        "maxX": 1936,
+        "maxY": 3968,
+        "maxZ": 400
+      },
+      "faces": 5465,
+      "entities": 173,
+      "textures": 30
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/ger2015_x/ger2015_x.bsp",
+      "name": "ger2015_x",
+      "type": "bsp",
+      "bytes": 1022412,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 20,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 32,
+        "ammo": 62,
+        "health": 18,
+        "armor": 10,
+        "items": 192,
+        "lights": 151
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 8,
+        "dmSpawns": 20,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 32,
+        "ammo": 62,
+        "health": 18,
+        "armor": 10,
+        "items": 192,
+        "lights": 151
+      },
+      "bounds": {
+        "minX": -904,
+        "minY": -2160,
+        "minZ": -72,
+        "maxX": 904,
+        "maxY": 2160,
+        "maxZ": 344
+      },
+      "faces": 1725,
+      "entities": 431,
+      "textures": 19
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/getquaked/getquaked.bsp",
+      "name": "getquaked",
+      "type": "bsp",
+      "bytes": 2275668,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 16,
+        "team2Spawns": 16,
+        "dmSpawns": 32,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 16,
+        "ammo": 22,
+        "health": 5,
+        "armor": 4,
+        "items": 77,
+        "lights": 490
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 16,
+        "team2Spawns": 16,
+        "dmSpawns": 32,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 16,
+        "ammo": 22,
+        "health": 5,
+        "armor": 4,
+        "items": 77,
+        "lights": 490
+      },
+      "bounds": {
+        "minX": -1648,
+        "minY": -1040,
+        "minZ": -336,
+        "maxX": 1648,
+        "maxY": 1040,
+        "maxZ": 392
+      },
+      "faces": 4448,
+      "entities": 739,
+      "textures": 19
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/gf_iraqctf/gf_iraqctf.bsp",
+      "name": "gf_iraqctf",
+      "type": "bsp",
+      "bytes": 1336884,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 9,
+        "ammo": 12,
+        "health": 8,
+        "armor": 2,
+        "items": 47,
+        "lights": 31
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 9,
+        "ammo": 12,
+        "health": 8,
+        "armor": 2,
+        "items": 47,
+        "lights": 31
+      },
+      "bounds": {
+        "minX": -2768,
+        "minY": -976,
+        "minZ": -208,
+        "maxX": 2896,
+        "maxY": 1168,
+        "maxZ": 336
+      },
+      "faces": 3643,
+      "entities": 105,
+      "textures": 28
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/holdingyard/holdingyard.bsp",
+      "name": "holdingyard",
+      "type": "bsp",
+      "bytes": 1551220,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 10,
+        "ammo": 12,
+        "health": 4,
+        "armor": 6,
+        "items": 52,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 10,
+        "ammo": 12,
+        "health": 4,
+        "armor": 6,
+        "items": 52,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -816,
+        "minY": -1700,
+        "minZ": -400,
+        "maxX": 820,
+        "maxY": 1700,
+        "maxZ": 340
+      },
+      "faces": 2525,
+      "entities": 154,
+      "textures": 34
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/iran2004/iran2004.bsp",
+      "name": "iran2004",
+      "type": "bsp",
+      "bytes": 2394312,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 13,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 23,
+        "ammo": 20,
+        "health": 6,
+        "armor": 4,
+        "items": 81,
+        "lights": 119
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 13,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 23,
+        "ammo": 20,
+        "health": 6,
+        "armor": 4,
+        "items": 81,
+        "lights": 119
+      },
+      "bounds": {
+        "minX": -2432,
+        "minY": -1768,
+        "minZ": 80,
+        "maxX": 664,
+        "maxY": 752,
+        "maxZ": 588
+      },
+      "faces": 4091,
+      "entities": 281,
+      "textures": 28
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/marocctf1/marocctf1.bsp",
+      "name": "marocctf1",
+      "type": "bsp",
+      "bytes": 1785760,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 7,
+        "dmSpawns": 20,
+        "starts": 2,
+        "intermissions": 1,
+        "weapons": 21,
+        "ammo": 28,
+        "health": 14,
+        "armor": 3,
+        "items": 99,
+        "lights": 43
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 7,
+        "dmSpawns": 20,
+        "starts": 2,
+        "intermissions": 1,
+        "weapons": 21,
+        "ammo": 28,
+        "health": 14,
+        "armor": 3,
+        "items": 99,
+        "lights": 43
+      },
+      "bounds": {
+        "minX": -1424,
+        "minY": -2784,
+        "minZ": -48,
+        "maxX": 1424,
+        "maxY": 2784,
+        "maxZ": 656
+      },
+      "faces": 5616,
+      "entities": 309,
+      "textures": 58
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/mexctf1/mexctf1.bsp",
+      "name": "mexctf1",
+      "type": "bsp",
+      "bytes": 2528324,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 19,
+        "ammo": 22,
+        "health": 7,
+        "armor": 4,
+        "items": 66,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 9,
+        "team2Spawns": 9,
+        "dmSpawns": 12,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 19,
+        "ammo": 22,
+        "health": 7,
+        "armor": 4,
+        "items": 66,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -1000,
+        "minY": -624,
+        "minZ": 40,
+        "maxX": 2000,
+        "maxY": 1648,
+        "maxZ": 592
+      },
+      "faces": 5528,
+      "entities": 136,
+      "textures": 38
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/mpctf1/mpctf1.bsp",
+      "name": "mpctf1",
+      "type": "bsp",
+      "bytes": 1185036,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 14,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 24,
+        "ammo": 20,
+        "health": 6,
+        "armor": 5,
+        "items": 81,
+        "lights": 12
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 14,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 24,
+        "ammo": 20,
+        "health": 6,
+        "armor": 5,
+        "items": 81,
+        "lights": 12
+      },
+      "bounds": {
+        "minX": -1648,
+        "minY": -1296,
+        "minZ": -240,
+        "maxX": 1584,
+        "maxY": 1296,
+        "maxZ": 400
+      },
+      "faces": 2746,
+      "entities": 128,
+      "textures": 16
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/rdamctf2/rdamctf2.bsp",
+      "name": "rdamctf2",
+      "type": "bsp",
+      "bytes": 1638556,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 20,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 14,
+        "health": 6,
+        "armor": 3,
+        "items": 70,
+        "lights": 119
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 20,
+        "starts": 1,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 14,
+        "health": 6,
+        "armor": 3,
+        "items": 70,
+        "lights": 119
+      },
+      "bounds": {
+        "minX": -208,
+        "minY": -3552,
+        "minZ": -128,
+        "maxX": 1232,
+        "maxY": 2528,
+        "maxZ": 608
+      },
+      "faces": 5241,
+      "entities": 277,
+      "textures": 51
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/temple/temple.bsp",
+      "name": "temple",
+      "type": "bsp",
+      "bytes": 1821536,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 14,
+        "ammo": 20,
+        "health": 8,
+        "armor": 7,
+        "items": 77,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 14,
+        "ammo": 20,
+        "health": 8,
+        "armor": 7,
+        "items": 77,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -3184,
+        "minY": -1824,
+        "minZ": 16,
+        "maxX": 3056,
+        "maxY": 848,
+        "maxZ": 720
+      },
+      "faces": 3233,
+      "entities": 91,
+      "textures": 17
+    },
+    {
+      "category": "medium",
+      "path": "examples/medium/tunnelsctf/tunnelsctf.bsp",
+      "name": "tunnelsctf",
+      "type": "bsp",
+      "bytes": 813064,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 11,
+        "ammo": 10,
+        "health": 6,
+        "armor": 4,
+        "items": 63,
+        "lights": 88
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 3,
+        "team2Spawns": 3,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 11,
+        "ammo": 10,
+        "health": 6,
+        "armor": 4,
+        "items": 63,
+        "lights": 88
+      },
+      "bounds": {
+        "minX": -792,
+        "minY": -1040,
+        "minZ": -72,
+        "maxX": 384,
+        "maxY": 3912,
+        "maxZ": 528
+      },
+      "faces": 2031,
+      "entities": 161,
+      "textures": 12
+    },
+    {
+      "category": "large",
+      "path": "examples/large/2010aka/2010aka.bsp",
+      "name": "2010aka",
+      "type": "bsp",
+      "bytes": 3493860,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 10,
+        "health": 2,
+        "armor": 2,
+        "items": 32,
+        "lights": 8
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 5,
+        "team2Spawns": 5,
+        "dmSpawns": 4,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 10,
+        "health": 2,
+        "armor": 2,
+        "items": 32,
+        "lights": 8
+      },
+      "bounds": {
+        "minX": -712,
+        "minY": -2064,
+        "minZ": -504,
+        "maxX": 1328,
+        "maxY": 3168,
+        "maxZ": 336
+      },
+      "faces": 6881,
+      "entities": 153,
+      "textures": 75
+    },
+    {
+      "category": "large",
+      "path": "examples/large/akercity/akercity.bsp",
+      "name": "akercity",
+      "type": "bsp",
+      "bytes": 2052088,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 11,
+        "team2Spawns": 11,
+        "dmSpawns": 2,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 18,
+        "health": 10,
+        "armor": 4,
+        "items": 72,
+        "lights": 291
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 11,
+        "team2Spawns": 11,
+        "dmSpawns": 2,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 18,
+        "ammo": 18,
+        "health": 10,
+        "armor": 4,
+        "items": 72,
+        "lights": 291
+      },
+      "bounds": {
+        "minX": -896,
+        "minY": -596,
+        "minZ": -128,
+        "maxX": 1072,
+        "maxY": 4084,
+        "maxZ": 400
+      },
+      "faces": 5098,
+      "entities": 425,
+      "textures": 68
+    },
+    {
+      "category": "large",
+      "path": "examples/large/aztec2001/aztec2001.bsp",
+      "name": "aztec2001",
+      "type": "bsp",
+      "bytes": 1980340,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 28,
+        "ammo": 17,
+        "health": 9,
+        "armor": 5,
+        "items": 83,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 18,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 28,
+        "ammo": 17,
+        "health": 9,
+        "armor": 5,
+        "items": 83,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -2272,
+        "minY": -1808,
+        "minZ": -560,
+        "maxX": 3712,
+        "maxY": 1536,
+        "maxZ": 208
+      },
+      "faces": 4323,
+      "entities": 212,
+      "textures": 38
+    },
+    {
+      "category": "large",
+      "path": "examples/large/bronx/bronx.bsp",
+      "name": "bronx",
+      "type": "bsp",
+      "bytes": 2487552,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 11,
+        "team2Spawns": 13,
+        "dmSpawns": 9,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 39,
+        "health": 10,
+        "armor": 7,
+        "items": 133,
+        "lights": 24
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 11,
+        "team2Spawns": 13,
+        "dmSpawns": 9,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 26,
+        "ammo": 39,
+        "health": 10,
+        "armor": 7,
+        "items": 133,
+        "lights": 24
+      },
+      "bounds": {
+        "minX": -16,
+        "minY": -16,
+        "minZ": -16,
+        "maxX": 4104,
+        "maxY": 4104,
+        "maxZ": 528
+      },
+      "faces": 7205,
+      "entities": 319,
+      "textures": 237
+    },
+    {
+      "category": "large",
+      "path": "examples/large/burnoutam/burnoutam.bsp",
+      "name": "burnoutam",
+      "type": "bsp",
+      "bytes": 2968924,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 9,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 21,
+        "health": 10,
+        "armor": 9,
+        "items": 92,
+        "lights": 88
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 4,
+        "dmSpawns": 9,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 17,
+        "ammo": 21,
+        "health": 10,
+        "armor": 9,
+        "items": 92,
+        "lights": 88
+      },
+      "bounds": {
+        "minX": -2504,
+        "minY": -1824,
+        "minZ": -400,
+        "maxX": 1352,
+        "maxY": 528,
+        "maxZ": 1032
+      },
+      "faces": 6654,
+      "entities": 378,
+      "textures": 51
+    },
+    {
+      "category": "large",
+      "path": "examples/large/gerctf2/gerctf2.bsp",
+      "name": "gerctf2",
+      "type": "bsp",
+      "bytes": 1533592,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 12,
+        "starts": 0,
+        "intermissions": 2,
+        "weapons": 23,
+        "ammo": 20,
+        "health": 7,
+        "armor": 4,
+        "items": 76,
+        "lights": 57
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 10,
+        "team2Spawns": 10,
+        "dmSpawns": 12,
+        "starts": 0,
+        "intermissions": 2,
+        "weapons": 23,
+        "ammo": 20,
+        "health": 7,
+        "armor": 4,
+        "items": 76,
+        "lights": 57
+      },
+      "bounds": {
+        "minX": -2000,
+        "minY": -2704,
+        "minZ": -656,
+        "maxX": 976,
+        "maxY": 3728,
+        "maxZ": 752
+      },
+      "faces": 4484,
+      "entities": 253,
+      "textures": 52
+    },
+    {
+      "category": "large",
+      "path": "examples/large/iraq/iraq.bsp",
+      "name": "iraq",
+      "type": "bsp",
+      "bytes": 2191796,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 18,
+        "health": 10,
+        "armor": 4,
+        "items": 70,
+        "lights": 6
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 6,
+        "dmSpawns": 0,
+        "starts": 0,
+        "intermissions": 1,
+        "weapons": 20,
+        "ammo": 18,
+        "health": 10,
+        "armor": 4,
+        "items": 70,
+        "lights": 6
+      },
+      "bounds": {
+        "minX": -64,
+        "minY": -936,
+        "minZ": 0,
+        "maxX": 3600,
+        "maxY": 2308,
+        "maxZ": 368
+      },
+      "faces": 4035,
+      "entities": 112,
+      "textures": 56
+    },
+    {
+      "category": "large",
+      "path": "examples/large/irqctf2/irqctf2.bsp",
+      "name": "irqctf2",
+      "type": "bsp",
+      "bytes": 2409836,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 8,
+        "team2Spawns": 9,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 19,
+        "ammo": 23,
+        "health": 8,
+        "armor": 3,
+        "items": 73,
+        "lights": 80
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 8,
+        "team2Spawns": 9,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 19,
+        "ammo": 23,
+        "health": 8,
+        "armor": 3,
+        "items": 73,
+        "lights": 80
+      },
+      "bounds": {
+        "minX": -2552,
+        "minY": -464,
+        "minZ": -144,
+        "maxX": 1056,
+        "maxY": 2256,
+        "maxZ": 272
+      },
+      "faces": 6909,
+      "entities": 210,
+      "textures": 53
+    },
+    {
+      "category": "large",
+      "path": "examples/large/irqctf3/irqctf3.bsp",
+      "name": "irqctf3",
+      "type": "bsp",
+      "bytes": 3994800,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 17,
+        "team2Spawns": 16,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 23,
+        "ammo": 38,
+        "health": 10,
+        "armor": 6,
+        "items": 117,
+        "lights": 495
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 17,
+        "team2Spawns": 16,
+        "dmSpawns": 0,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 23,
+        "ammo": 38,
+        "health": 10,
+        "armor": 6,
+        "items": 117,
+        "lights": 495
+      },
+      "bounds": {
+        "minX": -3488,
+        "minY": -2880,
+        "minZ": 248,
+        "maxX": 1616,
+        "maxY": 3632,
+        "maxZ": 888
+      },
+      "faces": 15033,
+      "entities": 717,
+      "textures": 99
+    },
+    {
+      "category": "large",
+      "path": "examples/large/losttomb/losttomb.bsp",
+      "name": "losttomb",
+      "type": "bsp",
+      "bytes": 2281116,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 21,
+        "ammo": 18,
+        "health": 4,
+        "armor": 2,
+        "items": 65,
+        "lights": 22
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 12,
+        "team2Spawns": 12,
+        "dmSpawns": 16,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 21,
+        "ammo": 18,
+        "health": 4,
+        "armor": 2,
+        "items": 65,
+        "lights": 22
+      },
+      "bounds": {
+        "minX": -848,
+        "minY": -1152,
+        "minZ": -336,
+        "maxX": 1288,
+        "maxY": 4048,
+        "maxZ": 752
+      },
+      "faces": 4413,
+      "entities": 180,
+      "textures": 42
+    },
+    {
+      "category": "large",
+      "path": "examples/large/nycctf2/nycctf2.bsp",
+      "name": "nycctf2",
+      "type": "bsp",
+      "bytes": 1528628,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 19,
+        "team2Spawns": 16,
+        "dmSpawns": 12,
+        "starts": 0,
+        "intermissions": 2,
+        "weapons": 30,
+        "ammo": 27,
+        "health": 13,
+        "armor": 6,
+        "items": 102,
+        "lights": 40
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 19,
+        "team2Spawns": 16,
+        "dmSpawns": 12,
+        "starts": 0,
+        "intermissions": 2,
+        "weapons": 30,
+        "ammo": 27,
+        "health": 13,
+        "armor": 6,
+        "items": 102,
+        "lights": 40
+      },
+      "bounds": {
+        "minX": -2640,
+        "minY": -1744,
+        "minZ": -272,
+        "maxX": 1008,
+        "maxY": 1712,
+        "maxZ": 720
+      },
+      "faces": 5474,
+      "entities": 254,
+      "textures": 109
+    },
+    {
+      "category": "large",
+      "path": "examples/large/nycctf3/nycctf3.bsp",
+      "name": "nycctf3",
+      "type": "bsp",
+      "bytes": 1764024,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 11,
+        "team2Spawns": 11,
+        "dmSpawns": 11,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 21,
+        "ammo": 28,
+        "health": 8,
+        "armor": 4,
+        "items": 83,
+        "lights": 90
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 11,
+        "team2Spawns": 11,
+        "dmSpawns": 11,
+        "starts": 1,
+        "intermissions": 2,
+        "weapons": 21,
+        "ammo": 28,
+        "health": 8,
+        "armor": 4,
+        "items": 83,
+        "lights": 90
+      },
+      "bounds": {
+        "minX": -1848,
+        "minY": -728,
+        "minZ": -184,
+        "maxX": 2872,
+        "maxY": 1752,
+        "maxZ": 336
+      },
+      "faces": 6235,
+      "entities": 280,
+      "textures": 91
+    },
+    {
+      "category": "large",
+      "path": "examples/large/sofiactf/sofiactf.bsp",
+      "name": "sofiactf",
+      "type": "bsp",
+      "bytes": 3054108,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 14,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 29,
+        "ammo": 48,
+        "health": 29,
+        "armor": 11,
+        "items": 158,
+        "lights": 4
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 14,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 29,
+        "ammo": 48,
+        "health": 29,
+        "armor": 11,
+        "items": 158,
+        "lights": 4
+      },
+      "bounds": {
+        "minX": -4111,
+        "minY": -1616,
+        "minZ": -336,
+        "maxX": 4111,
+        "maxY": 1616,
+        "maxZ": 336
+      },
+      "faces": 6713,
+      "entities": 247,
+      "textures": 106
+    },
+    {
+      "category": "large",
+      "path": "examples/large/terror51ctf_mod2/terror51ctf_mod2.bsp",
+      "name": "terror51ctf_mod2",
+      "type": "bsp",
+      "bytes": 1757064,
+      "counts": {
+        "flags": 2,
+        "bases": 2,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 13,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 18,
+        "health": 12,
+        "armor": 6,
+        "items": 79,
+        "lights": 182
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 13,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 13,
+        "ammo": 18,
+        "health": 12,
+        "armor": 6,
+        "items": 79,
+        "lights": 182
+      },
+      "bounds": {
+        "minX": -784,
+        "minY": -1936,
+        "minZ": -160,
+        "maxX": 1560,
+        "maxY": 2624,
+        "maxZ": 528
+      },
+      "faces": 4475,
+      "entities": 308,
+      "textures": 41
+    },
+    {
+      "category": "unfiled",
+      "path": "examples/unfiled/deposit-ch/deposit-ch.bsp",
+      "name": "deposit-ch",
+      "type": "bsp",
+      "bytes": 83196,
+      "counts": {
+        "flags": 0,
+        "bases": 0,
+        "team1Spawns": 4,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 2,
+        "armor": 2,
+        "items": 18,
+        "lights": 7
+      },
+      "ctf": {
+        "flags": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "bases": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "team1Spawns": 4,
+        "team2Spawns": 5,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 0,
+        "health": 2,
+        "armor": 2,
+        "items": 18,
+        "lights": 7
+      },
+      "bounds": {
+        "minX": -1584,
+        "minY": -208,
+        "minZ": -112,
+        "maxX": 272,
+        "maxY": 208,
+        "maxZ": 176
+      },
+      "faces": 213,
+      "entities": 48,
+      "textures": 9
+    },
+    {
+      "category": "unfiled",
+      "path": "examples/unfiled/icebreaker/icebreaker.bsp",
+      "name": "icebreaker",
+      "type": "bsp",
+      "bytes": 2854704,
+      "counts": {
+        "flags": 2,
+        "bases": 0,
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 14,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 14,
+        "health": 11,
+        "armor": 7,
+        "items": 57,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 1,
+          "team2": 1,
+          "other": 0
+        },
+        "bases": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "team1Spawns": 7,
+        "team2Spawns": 7,
+        "dmSpawns": 14,
+        "starts": 2,
+        "intermissions": 0,
+        "weapons": 14,
+        "ammo": 14,
+        "health": 11,
+        "armor": 7,
+        "items": 57,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -2104,
+        "minY": -2720,
+        "minZ": -520,
+        "maxX": 1168,
+        "maxY": 792,
+        "maxZ": 264
+      },
+      "faces": 7441,
+      "entities": 122,
+      "textures": 79
+    },
+    {
+      "category": "unfiled",
+      "path": "examples/unfiled/kanejaku/kanejaku.bsp",
+      "name": "kanejaku",
+      "type": "bsp",
+      "bytes": 2083532,
+      "counts": {
+        "flags": 0,
+        "bases": 0,
+        "team1Spawns": 0,
+        "team2Spawns": 0,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 13,
+        "health": 6,
+        "armor": 1,
+        "items": 38,
+        "lights": 2
+      },
+      "ctf": {
+        "flags": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "bases": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "team1Spawns": 0,
+        "team2Spawns": 0,
+        "dmSpawns": 6,
+        "starts": 1,
+        "intermissions": 0,
+        "weapons": 7,
+        "ammo": 13,
+        "health": 6,
+        "armor": 1,
+        "items": 38,
+        "lights": 2
+      },
+      "bounds": {
+        "minX": -808,
+        "minY": -1488,
+        "minZ": -176,
+        "maxX": 808,
+        "maxY": 1488,
+        "maxZ": 344
+      },
+      "faces": 5950,
+      "entities": 101,
+      "textures": 71
+    },
+    {
+      "category": "unfiled",
+      "path": "examples/unfiled/quick_kill/quick_kill.bsp",
+      "name": "quick_kill",
+      "type": "bsp",
+      "bytes": 252888,
+      "counts": {
+        "flags": 0,
+        "bases": 0,
+        "team1Spawns": 6,
+        "team2Spawns": 5,
+        "dmSpawns": 13,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 15,
+        "ammo": 20,
+        "health": 4,
+        "armor": 6,
+        "items": 75,
+        "lights": 0
+      },
+      "ctf": {
+        "flags": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "bases": {
+          "team1": 0,
+          "team2": 0,
+          "other": 0
+        },
+        "team1Spawns": 6,
+        "team2Spawns": 5,
+        "dmSpawns": 13,
+        "starts": 0,
+        "intermissions": 0,
+        "weapons": 15,
+        "ammo": 20,
+        "health": 4,
+        "armor": 6,
+        "items": 75,
+        "lights": 0
+      },
+      "bounds": {
+        "minX": -1224,
+        "minY": -648,
+        "minZ": -160,
+        "maxX": 1224,
+        "maxY": 648,
+        "maxZ": 664
+      },
+      "faces": 1117,
+      "entities": 108,
+      "textures": 28
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+textures/sky/sib_side
+textures/sky/sib_side
+textures/sky/sib_side
+textures/sky/sib_side
+textures/sky/sib_up
+textures/sky/sib_dn
+
+

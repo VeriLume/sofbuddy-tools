@@ -1,0 +1,7 @@
+Source: https://github.com/plowsof/sof1maps/blob/main/dm/chaos_pawnshop_ctf.zip
+Raw: https://raw.githubusercontent.com/plowsof/sof1maps/main/dm/chaos_pawnshop_ctf.zip
+BSP inside zip: maps/dm/chaos_pawnshop_ctf.bsp
+Playlist: size_C (tiny)
+Playlist note: (none)
+Imported: 2026-11-30
+License: not stated in the sof1maps repository; verify with the original author before redistribution.

@@ -1,0 +1,7 @@
+Source: https://github.com/plowsof/sof1maps/blob/main/dm/ctfharbour.zip
+Raw: https://raw.githubusercontent.com/plowsof/sof1maps/main/dm/ctfharbour.zip
+BSP inside zip: maps/dm/ctfharbour.bsp
+Playlist: size_F (medium)
+Playlist note: (none)
+Imported: 2026-11-30
+License: not stated in the sof1maps repository; verify with the original author before redistribution.

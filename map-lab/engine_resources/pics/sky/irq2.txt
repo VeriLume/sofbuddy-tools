@@ -1,0 +1,7 @@
+textures/sky/oil_1
+textures/sky/oil_2
+textures/sky/oil_1
+textures/sky/oil_2
+textures/sky/oil_up
+none
+

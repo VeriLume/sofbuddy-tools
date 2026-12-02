@@ -1,0 +1,7 @@
+Source: https://github.com/plowsof/sof1maps/blob/main/dm/westwood_x.zip
+Raw: https://raw.githubusercontent.com/plowsof/sof1maps/main/dm/westwood_x.zip
+BSP inside zip: maps/dm/westwood_x.bsp
+Playlist: size_D (small)
+Playlist note: Cowboy Map
+Imported: 2026-11-30
+License: not stated in the sof1maps repository; verify with the original author before redistribution.

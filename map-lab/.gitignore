@@ -1,0 +1,16 @@
+# Scratch maps, compiler staging, previews and Chrome profiles.
+work/*
+!work/README.md
+work/.chrome/
+work/compile/
+
+# Compiler by-products that are never source of truth.
+**/*.prt
+**/*.pts
+**/*.lit
+**/compile.log
+**/preview-chrome.log
+
+# Local game/pak copies that must not enter the repo.
+work/**/base/
+work/**/*.pak

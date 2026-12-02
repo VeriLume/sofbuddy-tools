@@ -29,6 +29,9 @@ entry: Entry points {
   replay: `/replay/` · `.sbd` replay viewer: top-down, flat first-person, WebGL2 3D {
     shape: hexagon
   }
+  maplab: `map-lab/` · AI map authoring workspace: examples, reference, validator, Wine compiler, headless preview, MCP {
+    shape: hexagon
+  }
 }
 
 core: Core · parse, edit, persist {
@@ -117,6 +120,8 @@ entry.boot -> ext.gl: "scene"
 entry.files -> ext.clip: "paste"
 entry.replay -> core.replay
 core.replay -> ext.pak: "BSP + `.m32` + sky"
+entry.maplab -> ext.gl: "headless preview"
+entry.maplab -> ext.pak: "stock textures"
 state.dist -> ext.host: "upload"
 
 classes: {
@@ -145,3 +150,4 @@ entry.boot.class: entry
 entry.dev.class: entry
 entry.prod.class: entry
 entry.replay.class: entry
+entry.maplab.class: entry

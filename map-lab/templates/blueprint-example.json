@@ -1,0 +1,36 @@
+{
+  "grid": 16,
+  "wallThickness": 32,
+  "world": {
+    "message": "Blueprint Example",
+    "sky": "ny",
+    "_sun_light": "80",
+    "_sun_angle": "35 -55",
+    "_sun_color": "1 0.96 0.86"
+  },
+  "rooms": [
+    {
+      "id": "west",
+      "bounds": { "min": [-256, -256, 0], "max": [256, 256, 256] }
+    },
+    {
+      "id": "east",
+      "bounds": { "min": [256, -256, 0], "max": [768, 256, 256] }
+    }
+  ],
+  "connections": [
+    {
+      "from": "west",
+      "to": "east",
+      "side": "east",
+      "width": 128,
+      "height": 128
+    }
+  ],
+  "entities": [
+    { "classname": "info_player_deathmatch", "origin": [-128, 0, 24] },
+    { "classname": "info_player_deathmatch", "origin": [128, 0, 24], "angle": 180 },
+    { "classname": "info_player_deathmatch", "origin": [384, 0, 24], "angle": 180 },
+    { "classname": "info_player_deathmatch", "origin": [640, 0, 24] }
+  ]
+}

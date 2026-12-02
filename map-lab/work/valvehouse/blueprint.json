@@ -1,0 +1,737 @@
+{
+  "grid": 16,
+  "wallThickness": 32,
+  "world": {
+    "message": "Valvehouse",
+    "_sun_ambient": "12"
+  },
+  "rooms": [
+    {
+      "id": "blue_base",
+      "bounds": {
+        "min": [
+          -896,
+          -320,
+          0
+        ],
+        "max": [
+          -576,
+          320,
+          192
+        ]
+      },
+      "floorTexture": "armory/1_concrete_floor",
+      "wallTexture": "armory/1_concrete_floor2",
+      "ceilingTexture": "armory/1_concrete_floor2"
+    },
+    {
+      "id": "blue_main",
+      "bounds": {
+        "min": [
+          -576,
+          -128,
+          0
+        ],
+        "max": [
+          -256,
+          128,
+          192
+        ]
+      }
+    },
+    {
+      "id": "mid",
+      "bounds": {
+        "min": [
+          -256,
+          -320,
+          0
+        ],
+        "max": [
+          256,
+          320,
+          192
+        ]
+      }
+    },
+    {
+      "id": "red_main",
+      "bounds": {
+        "min": [
+          256,
+          -128,
+          0
+        ],
+        "max": [
+          576,
+          128,
+          192
+        ]
+      }
+    },
+    {
+      "id": "red_base",
+      "bounds": {
+        "min": [
+          576,
+          -320,
+          0
+        ],
+        "max": [
+          896,
+          320,
+          192
+        ]
+      },
+      "floorTexture": "armory/1_concrete_floor",
+      "wallTexture": "armory/1_concrete_floor2",
+      "ceilingTexture": "armory/1_concrete_floor2"
+    },
+    {
+      "id": "blue_north_outer",
+      "bounds": {
+        "min": [
+          -896,
+          320,
+          0
+        ],
+        "max": [
+          -576,
+          576,
+          192
+        ]
+      }
+    },
+    {
+      "id": "blue_north_inner",
+      "bounds": {
+        "min": [
+          -576,
+          320,
+          0
+        ],
+        "max": [
+          -256,
+          576,
+          192
+        ]
+      }
+    },
+    {
+      "id": "north_mid",
+      "bounds": {
+        "min": [
+          -256,
+          320,
+          0
+        ],
+        "max": [
+          256,
+          576,
+          192
+        ]
+      }
+    },
+    {
+      "id": "red_north_inner",
+      "bounds": {
+        "min": [
+          256,
+          320,
+          0
+        ],
+        "max": [
+          576,
+          576,
+          192
+        ]
+      }
+    },
+    {
+      "id": "red_north_outer",
+      "bounds": {
+        "min": [
+          576,
+          320,
+          0
+        ],
+        "max": [
+          896,
+          576,
+          192
+        ]
+      }
+    },
+    {
+      "id": "blue_south_outer",
+      "bounds": {
+        "min": [
+          -896,
+          -576,
+          0
+        ],
+        "max": [
+          -576,
+          -320,
+          192
+        ]
+      }
+    },
+    {
+      "id": "blue_south_inner",
+      "bounds": {
+        "min": [
+          -576,
+          -576,
+          0
+        ],
+        "max": [
+          -256,
+          -320,
+          192
+        ]
+      }
+    },
+    {
+      "id": "south_mid",
+      "bounds": {
+        "min": [
+          -256,
+          -576,
+          0
+        ],
+        "max": [
+          256,
+          -320,
+          192
+        ]
+      }
+    },
+    {
+      "id": "red_south_inner",
+      "bounds": {
+        "min": [
+          256,
+          -576,
+          0
+        ],
+        "max": [
+          576,
+          -320,
+          192
+        ]
+      }
+    },
+    {
+      "id": "red_south_outer",
+      "bounds": {
+        "min": [
+          576,
+          -576,
+          0
+        ],
+        "max": [
+          896,
+          -320,
+          192
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "blue_base",
+      "to": "blue_main",
+      "side": "east",
+      "width": 160,
+      "height": 144
+    },
+    {
+      "from": "blue_main",
+      "to": "mid",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "mid",
+      "to": "red_main",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "red_main",
+      "to": "red_base",
+      "side": "east",
+      "width": 160,
+      "height": 144
+    },
+    {
+      "from": "blue_base",
+      "to": "blue_north_outer",
+      "side": "north",
+      "width": 128,
+      "height": 144
+    },
+    {
+      "from": "blue_north_outer",
+      "to": "blue_north_inner",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "blue_north_inner",
+      "to": "north_mid",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "north_mid",
+      "to": "red_north_inner",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "red_north_inner",
+      "to": "red_north_outer",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "red_base",
+      "to": "red_north_outer",
+      "side": "north",
+      "width": 128,
+      "height": 144
+    },
+    {
+      "from": "blue_base",
+      "to": "blue_south_outer",
+      "side": "south",
+      "width": 128,
+      "height": 144
+    },
+    {
+      "from": "blue_south_outer",
+      "to": "blue_south_inner",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "blue_south_inner",
+      "to": "south_mid",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "south_mid",
+      "to": "red_south_inner",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "red_south_inner",
+      "to": "red_south_outer",
+      "side": "east",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "from": "red_base",
+      "to": "red_south_outer",
+      "side": "south",
+      "width": 128,
+      "height": 144
+    },
+    {
+      "from": "mid",
+      "to": "north_mid",
+      "side": "north",
+      "width": 160,
+      "height": 144
+    },
+    {
+      "from": "mid",
+      "to": "south_mid",
+      "side": "south",
+      "width": 160,
+      "height": 144
+    }
+  ],
+  "entities": [
+    {
+      "classname": "item_ctf_flag",
+      "origin": [
+        -736,
+        0,
+        8
+      ],
+      "keys": {
+        "count": "1"
+      }
+    },
+    {
+      "classname": "misc_ctf_base",
+      "origin": [
+        -736,
+        0,
+        24
+      ],
+      "keys": {
+        "count": "1"
+      }
+    },
+    {
+      "classname": "item_ctf_flag",
+      "origin": [
+        736,
+        0,
+        8
+      ],
+      "keys": {
+        "count": "2"
+      }
+    },
+    {
+      "classname": "misc_ctf_base",
+      "origin": [
+        736,
+        0,
+        24
+      ],
+      "keys": {
+        "count": "2"
+      }
+    },
+    {
+      "classname": "info_player_team1",
+      "origin": [
+        -832,
+        -224,
+        24
+      ],
+      "angle": 0
+    },
+    {
+      "classname": "info_player_team1",
+      "origin": [
+        -832,
+        -96,
+        24
+      ],
+      "angle": 0
+    },
+    {
+      "classname": "info_player_team1",
+      "origin": [
+        -832,
+        96,
+        24
+      ],
+      "angle": 0
+    },
+    {
+      "classname": "info_player_team1",
+      "origin": [
+        -832,
+        224,
+        24
+      ],
+      "angle": 0
+    },
+    {
+      "classname": "info_player_team2",
+      "origin": [
+        832,
+        -224,
+        24
+      ],
+      "angle": 180
+    },
+    {
+      "classname": "info_player_team2",
+      "origin": [
+        832,
+        -96,
+        24
+      ],
+      "angle": 180
+    },
+    {
+      "classname": "info_player_team2",
+      "origin": [
+        832,
+        96,
+        24
+      ],
+      "angle": 180
+    },
+    {
+      "classname": "info_player_team2",
+      "origin": [
+        832,
+        224,
+        24
+      ],
+      "angle": 180
+    },
+    {
+      "classname": "info_player_start",
+      "origin": [
+        0,
+        -240,
+        24
+      ],
+      "angle": 90
+    },
+    {
+      "classname": "info_player_intermission",
+      "origin": [
+        0,
+        -240,
+        160
+      ],
+      "angle": 90
+    },
+    {
+      "classname": "item_weapon_shotgun",
+      "origin": [
+        -448,
+        0,
+        8
+      ]
+    },
+    {
+      "classname": "item_weapon_shotgun",
+      "origin": [
+        448,
+        0,
+        8
+      ]
+    },
+    {
+      "classname": "item_weapon_machinepistol",
+      "origin": [
+        -736,
+        448,
+        8
+      ]
+    },
+    {
+      "classname": "item_weapon_machinepistol",
+      "origin": [
+        736,
+        448,
+        8
+      ]
+    },
+    {
+      "classname": "item_weapon_assault_rifle",
+      "origin": [
+        -384,
+        -448,
+        8
+      ]
+    },
+    {
+      "classname": "item_weapon_assault_rifle",
+      "origin": [
+        384,
+        -448,
+        8
+      ]
+    },
+    {
+      "classname": "item_weapon_rocketlauncher",
+      "origin": [
+        0,
+        224,
+        8
+      ]
+    },
+    {
+      "classname": "item_ammo_shotgun",
+      "origin": [
+        -448,
+        64,
+        8
+      ]
+    },
+    {
+      "classname": "item_ammo_shotgun",
+      "origin": [
+        448,
+        64,
+        8
+      ]
+    },
+    {
+      "classname": "item_ammo_auto",
+      "origin": [
+        -736,
+        384,
+        8
+      ]
+    },
+    {
+      "classname": "item_ammo_auto",
+      "origin": [
+        736,
+        384,
+        8
+      ]
+    },
+    {
+      "classname": "item_ammo_rocket",
+      "origin": [
+        0,
+        288,
+        8
+      ]
+    },
+    {
+      "classname": "item_equip_armor",
+      "origin": [
+        0,
+        448,
+        8
+      ]
+    },
+    {
+      "classname": "item_equip_armor",
+      "origin": [
+        0,
+        -448,
+        8
+      ]
+    },
+    {
+      "classname": "item_health_small",
+      "origin": [
+        -448,
+        448,
+        8
+      ]
+    },
+    {
+      "classname": "item_health_small",
+      "origin": [
+        448,
+        448,
+        8
+      ]
+    },
+    {
+      "classname": "item_health_small",
+      "origin": [
+        -448,
+        -448,
+        8
+      ]
+    },
+    {
+      "classname": "item_health_small",
+      "origin": [
+        448,
+        -448,
+        8
+      ]
+    },
+    {
+      "classname": "item_health_small",
+      "origin": [
+        -128,
+        0,
+        8
+      ]
+    },
+    {
+      "classname": "item_health_small",
+      "origin": [
+        128,
+        0,
+        8
+      ]
+    },
+    {
+      "classname": "light",
+      "origin": [
+        -736,
+        0,
+        144
+      ],
+      "keys": {
+        "light": "260",
+        "_color": "0.18 0.32 1.0"
+      }
+    },
+    {
+      "classname": "light",
+      "origin": [
+        736,
+        0,
+        144
+      ],
+      "keys": {
+        "light": "260",
+        "_color": "1.0 0.22 0.14"
+      }
+    },
+    {
+      "classname": "light",
+      "origin": [
+        -96,
+        0,
+        144
+      ],
+      "keys": {
+        "light": "240",
+        "_color": "0.88 0.84 0.72"
+      }
+    },
+    {
+      "classname": "light",
+      "origin": [
+        96,
+        0,
+        144
+      ],
+      "keys": {
+        "light": "240",
+        "_color": "0.88 0.84 0.72"
+      }
+    },
+    {
+      "classname": "light",
+      "origin": [
+        -448,
+        448,
+        144
+      ],
+      "keys": {
+        "light": "180",
+        "_color": "0.72 0.8 0.9"
+      }
+    },
+    {
+      "classname": "light",
+      "origin": [
+        448,
+        -448,
+        144
+      ],
+      "keys": {
+        "light": "180",
+        "_color": "0.9 0.75 0.66"
+      }
+    }
+  ]
+}

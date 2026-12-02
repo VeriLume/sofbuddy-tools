@@ -1,0 +1,7 @@
+textures/sky/bos2_side1
+textures/sky/bos2_side2
+textures/sky/bos2_side1
+textures/sky/bos2_side2
+textures/sky/bos_up
+none
+

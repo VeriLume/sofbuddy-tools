@@ -1,0 +1,7 @@
+textures/sky/irq2_side1
+textures/sky/irq2_side2
+textures/sky/irq2_side1
+textures/sky/irq2_side2
+textures/sky/irq2_up
+none
+

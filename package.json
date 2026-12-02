@@ -8,7 +8,20 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test": "npm run test:replay",
-    "test:replay": "bash tools/tests/svdemo_viewer/run.sh"
+    "test:replay": "bash tools/tests/svdemo_viewer/run.sh",
+    "test:map": "node --test map-lab/tools/tests/*.test.mjs",
+    "map:validate": "node map-lab/tools/mapcheck.mjs",
+    "map:compile": "node map-lab/tools/compile-map.mjs",
+    "map:compile-ericw-sof": "node map-lab/tools/compile-ericw-sof.mjs",
+    "map:export:sof46": "node map-lab/tools/ericw-sof-export.mjs",
+    "map:preview": "node map-lab/tools/preview-map.mjs",
+    "map:bspinfo": "node map-lab/tools/bspinfo.mjs",
+    "map:catalog": "node map-lab/tools/analyze-examples.mjs",
+    "map:decompile": "node map-lab/tools/decompile-bsp.mjs",
+    "map:distill": "node map-lab/tools/distill-examples.mjs",
+    "map:build": "node map-lab/tools/blueprint-map.mjs",
+    "map:smoke": "node map-lab/tools/smoke.mjs",
+    "map:mcp": "node map-lab/tools/mcp/server.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.19.17",

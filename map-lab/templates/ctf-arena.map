@@ -1,0 +1,332 @@
+{
+"classname" "worldspawn"
+"message" "AI Arena CTF"
+"sky" "ny"
+"_sun_light" "100"
+"_sun_angle" "35 -55"
+"_sun_color" "1 0.96 0.86"
+"_sun_ambient" "8"
+"_sun_diffuse" "24"
+{
+( -800 -544 -32 ) ( 800 544 -32 ) ( -800 544 -32 ) armory/1_concrete_floor 0 0 0 0.5 0.5 0 0 0
+( -800 -544 0 ) ( 800 544 0 ) ( 800 -544 0 ) armory/1_concrete_floor 0 0 0 0.5 0.5 0 0 0
+( -800 -544 -32 ) ( 800 -544 0 ) ( 800 -544 -32 ) armory/1_concrete_floor 0 0 0 0.5 0.5 0 0 0
+( -800 544 -32 ) ( 800 544 0 ) ( -800 544 0 ) armory/1_concrete_floor 0 0 0 0.5 0.5 0 0 0
+( -800 -544 -32 ) ( -800 544 0 ) ( -800 -544 0 ) armory/1_concrete_floor 0 0 0 0.5 0.5 0 0 0
+( 800 -544 -32 ) ( 800 544 0 ) ( 800 544 -32 ) armory/1_concrete_floor 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -800 -544 320 ) ( 800 544 320 ) ( -800 544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -544 352 ) ( 800 544 352 ) ( 800 -544 352 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -544 320 ) ( 800 -544 352 ) ( 800 -544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 544 320 ) ( 800 544 352 ) ( -800 544 352 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -544 320 ) ( -800 544 352 ) ( -800 -544 352 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 -544 320 ) ( 800 544 352 ) ( 800 544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -800 544 0 ) ( 800 576 0 ) ( -800 576 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 544 320 ) ( 800 576 320 ) ( 800 544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 544 0 ) ( 800 544 320 ) ( 800 544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 576 0 ) ( 800 576 320 ) ( -800 576 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 544 0 ) ( -800 576 320 ) ( -800 544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 544 0 ) ( 800 576 320 ) ( 800 576 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -800 -576 0 ) ( 800 -544 0 ) ( -800 -544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -576 320 ) ( 800 -544 320 ) ( 800 -576 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -576 0 ) ( 800 -576 320 ) ( 800 -576 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -544 0 ) ( 800 -544 320 ) ( -800 -544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -576 0 ) ( -800 -544 320 ) ( -800 -576 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 -576 0 ) ( 800 -544 320 ) ( 800 -544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( 800 -544 0 ) ( 832 544 0 ) ( 800 544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 -544 320 ) ( 832 544 320 ) ( 832 -544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 -544 0 ) ( 832 -544 320 ) ( 832 -544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 544 0 ) ( 832 544 320 ) ( 800 544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 800 -544 0 ) ( 800 544 320 ) ( 800 -544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( 832 -544 0 ) ( 832 544 320 ) ( 832 544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -832 -544 0 ) ( -800 544 0 ) ( -832 544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -832 -544 320 ) ( -800 544 320 ) ( -800 -544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -832 -544 0 ) ( -800 -544 320 ) ( -800 -544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -832 544 0 ) ( -800 544 320 ) ( -832 544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -832 -544 0 ) ( -832 544 320 ) ( -832 -544 320 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+( -800 -544 0 ) ( -800 544 320 ) ( -800 544 0 ) armory/1_concrete_floor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -48 -48 0 ) ( 48 48 0 ) ( -48 48 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -48 -48 96 ) ( 48 48 96 ) ( 48 -48 96 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -48 -48 0 ) ( 48 -48 96 ) ( 48 -48 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -48 48 0 ) ( 48 48 96 ) ( -48 48 96 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -48 -48 0 ) ( -48 48 96 ) ( -48 -48 96 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 48 -48 0 ) ( 48 48 96 ) ( 48 48 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -176 -208 0 ) ( -96 -128 0 ) ( -176 -128 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 -208 56 ) ( -96 -128 56 ) ( -96 -208 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 -208 0 ) ( -96 -208 56 ) ( -96 -208 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 -128 0 ) ( -96 -128 56 ) ( -176 -128 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 -208 0 ) ( -176 -128 56 ) ( -176 -208 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -96 -208 0 ) ( -96 -128 56 ) ( -96 -128 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( 96 128 0 ) ( 176 208 0 ) ( 96 208 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 128 56 ) ( 176 208 56 ) ( 176 128 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 128 0 ) ( 176 128 56 ) ( 176 128 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 208 0 ) ( 176 208 56 ) ( 96 208 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 128 0 ) ( 96 208 56 ) ( 96 128 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 176 128 0 ) ( 176 208 56 ) ( 176 208 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -176 128 0 ) ( -96 208 0 ) ( -176 208 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 128 56 ) ( -96 208 56 ) ( -96 128 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 128 0 ) ( -96 128 56 ) ( -96 128 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 208 0 ) ( -96 208 56 ) ( -176 208 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -176 128 0 ) ( -176 208 56 ) ( -176 128 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -96 128 0 ) ( -96 208 56 ) ( -96 208 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( 96 -208 0 ) ( 176 -128 0 ) ( 96 -128 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 -208 56 ) ( 176 -128 56 ) ( 176 -208 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 -208 0 ) ( 176 -208 56 ) ( 176 -208 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 -128 0 ) ( 176 -128 56 ) ( 96 -128 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 96 -208 0 ) ( 96 -128 56 ) ( 96 -208 56 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 176 -208 0 ) ( 176 -128 56 ) ( 176 -128 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -560 -160 0 ) ( -528 -32 0 ) ( -560 -32 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 -160 112 ) ( -528 -32 112 ) ( -528 -160 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 -160 0 ) ( -528 -160 112 ) ( -528 -160 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 -32 0 ) ( -528 -32 112 ) ( -560 -32 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 -160 0 ) ( -560 -32 112 ) ( -560 -160 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -528 -160 0 ) ( -528 -32 112 ) ( -528 -32 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( -560 32 0 ) ( -528 160 0 ) ( -560 160 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 32 112 ) ( -528 160 112 ) ( -528 32 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 32 0 ) ( -528 32 112 ) ( -528 32 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 160 0 ) ( -528 160 112 ) ( -560 160 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -560 32 0 ) ( -560 160 112 ) ( -560 32 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( -528 32 0 ) ( -528 160 112 ) ( -528 160 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( 528 -160 0 ) ( 560 -32 0 ) ( 528 -32 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 -160 112 ) ( 560 -32 112 ) ( 560 -160 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 -160 0 ) ( 560 -160 112 ) ( 560 -160 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 -32 0 ) ( 560 -32 112 ) ( 528 -32 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 -160 0 ) ( 528 -32 112 ) ( 528 -160 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 560 -160 0 ) ( 560 -32 112 ) ( 560 -32 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+{
+( 528 32 0 ) ( 560 160 0 ) ( 528 160 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 32 112 ) ( 560 160 112 ) ( 560 32 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 32 0 ) ( 560 32 112 ) ( 560 32 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 160 0 ) ( 560 160 112 ) ( 528 160 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 528 32 0 ) ( 528 160 112 ) ( 528 32 112 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+( 560 32 0 ) ( 560 160 112 ) ( 560 160 0 ) armory/3_woodfloor2 0 0 0 0.5 0.5 0 0 0
+}
+}
+{
+"classname" "info_player_start"
+"origin" "0 -460 24"
+"angle" "90"
+}
+{
+"classname" "info_player_intermission"
+"angles" "0 90 0"
+"origin" "0 0 288"
+}
+{
+"classname" "item_ctf_flag"
+"count" "1"
+"origin" "-600 0 8"
+}
+{
+"classname" "misc_ctf_base"
+"count" "1"
+"origin" "-600 0 24"
+}
+{
+"classname" "item_ctf_flag"
+"count" "2"
+"origin" "600 0 8"
+}
+{
+"classname" "misc_ctf_base"
+"count" "2"
+"origin" "600 0 24"
+}
+{
+"classname" "info_player_team1"
+"origin" "-704 -160 24"
+"angle" "0"
+}
+{
+"classname" "info_player_team2"
+"origin" "704 -160 24"
+"angle" "180"
+}
+{
+"classname" "info_player_team1"
+"origin" "-704 -64 24"
+"angle" "0"
+}
+{
+"classname" "info_player_team2"
+"origin" "704 -64 24"
+"angle" "180"
+}
+{
+"classname" "info_player_team1"
+"origin" "-704 64 24"
+"angle" "0"
+}
+{
+"classname" "info_player_team2"
+"origin" "704 64 24"
+"angle" "180"
+}
+{
+"classname" "info_player_team1"
+"origin" "-704 160 24"
+"angle" "0"
+}
+{
+"classname" "info_player_team2"
+"origin" "704 160 24"
+"angle" "180"
+}
+{
+"classname" "item_weapon_shotgun"
+"origin" "-560 -104 8"
+"angle" "0"
+}
+{
+"classname" "item_weapon_shotgun"
+"origin" "-560 104 8"
+"angle" "0"
+}
+{
+"classname" "item_weapon_shotgun"
+"origin" "560 -104 8"
+"angle" "180"
+}
+{
+"classname" "item_weapon_shotgun"
+"origin" "560 104 8"
+"angle" "180"
+}
+{
+"classname" "item_weapon_shotgun"
+"origin" "0 -360 8"
+"angle" "90"
+}
+{
+"classname" "item_weapon_shotgun"
+"origin" "0 360 8"
+"angle" "270"
+}
+{
+"classname" "item_weapon_assault_rifle"
+"origin" "-144 0 8"
+"angle" "0"
+}
+{
+"classname" "item_weapon_assault_rifle"
+"origin" "144 0 8"
+"angle" "180"
+}
+{
+"classname" "item_equip_armor"
+"origin" "-300 0 8"
+}
+{
+"classname" "item_equip_armor"
+"origin" "300 0 8"
+}
+{
+"classname" "item_health_small"
+"count" "25"
+"origin" "-300 -192 8"
+}
+{
+"classname" "item_health_small"
+"count" "25"
+"origin" "-300 192 8"
+}
+{
+"classname" "item_health_small"
+"count" "25"
+"origin" "300 -192 8"
+}
+{
+"classname" "item_health_small"
+"count" "25"
+"origin" "300 192 8"
+}
+{
+"classname" "item_health_large"
+"origin" "0 0 96"
+}
+{
+"classname" "item_health_large"
+"origin" "-96 -128 56"
+}
+{
+"classname" "item_ammo_shotgun"
+"origin" "-80 -80 8"
+}
+{
+"classname" "item_ammo_shotgun"
+"origin" "80 80 8"
+}
+{
+"classname" "light"
+"light" "600"
+"_color" "1 0.95 0.82"
+"origin" "0 0 280"
+}
+{
+"classname" "light"
+"light" "420"
+"_color" "1 0.82 0.68"
+"origin" "-600 0 220"
+}
+{
+"classname" "light"
+"light" "420"
+"_color" "0.68 0.82 1"
+"origin" "600 0 220"
+}
+{
+"classname" "light"
+"light" "300"
+"origin" "-320 -320 240"
+}
+{
+"classname" "light"
+"light" "300"
+"origin" "-320 320 240"
+}
+{
+"classname" "light"
+"light" "300"
+"origin" "320 -320 240"
+}
+{
+"classname" "light"
+"light" "300"
+"origin" "320 320 240"
+}
+{
+"classname" "light"
+"light" "260"
+"origin" "0 -360 200"
+}
+{
+"classname" "light"
+"light" "260"
+"origin" "0 360 200"
+}

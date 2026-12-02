@@ -6,6 +6,10 @@
       "env": {
         "IDA_MCP_BASE": "http://127.0.0.1:31337"
       }
+    },
+    "sof-map-lab": {
+      "command": "node",
+      "args": ["map-lab/tools/mcp/server.mjs"]
     }
   }
 }

@@ -1,0 +1,7 @@
+textures/sky/tok1_side
+textures/sky/tok1_side2
+textures/sky/tok1_side
+textures/sky/tok1_side2
+textures/sky/tok1_up
+none
+

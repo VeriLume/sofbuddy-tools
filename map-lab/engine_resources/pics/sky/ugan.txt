@@ -1,0 +1,7 @@
+textures/sky/ugn_side
+textures/sky/ugn_side
+textures/sky/ugn_side
+textures/sky/ugn_side
+textures/sky/ugn_up
+none
+
